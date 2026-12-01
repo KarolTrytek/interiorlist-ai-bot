@@ -1,13 +1,6 @@
 {
   "wersja": 1,
   "problemy": {
-    "rec0HkYxKSU5T2GWx:cena": {
-      "typ": "cena",
-      "id": "rec0HkYxKSU5T2GWx",
-      "produkt": "Sofa 3-osobowa z funkcją spania Marsala",
-      "cena": null,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "rec0S7ND9XkfFnb2R:cena": {
       "typ": "cena",
       "id": "rec0S7ND9XkfFnb2R",
@@ -22,19 +15,19 @@
       "cena": null,
       "od": "2026-11-20T15:18+01:00"
     },
-    "rec0cbgGKHdftNFgr:cena": {
-      "typ": "cena",
-      "id": "rec0cbgGKHdftNFgr",
-      "produkt": "Kabel do lamp wiszących Fulvia",
-      "cena": 53.6,
-      "od": "2026-11-27T15:54+01:00"
-    },
     "rec1DCNqOTafYC2Is:cena": {
       "typ": "cena",
       "id": "rec1DCNqOTafYC2Is",
       "produkt": "Dywan Scala",
       "cena": 906.0,
       "od": "2026-11-27T15:54+01:00"
+    },
+    "rec1DCNqOTafYC2Is:malo": {
+      "typ": "malo",
+      "id": "rec1DCNqOTafYC2Is",
+      "produkt": "Dywan Scala",
+      "cena": null,
+      "od": "2026-12-02T00:41+01:00"
     },
     "rec1wLAwEYuAwvTMP:blad": {
       "typ": "blad",
@@ -78,19 +71,12 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "rec4qbodKMAr0SDvh:cena": {
-      "typ": "cena",
-      "id": "rec4qbodKMAr0SDvh",
-      "produkt": "Modułowa sofa narożna Sanremo",
-      "cena": null,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "rec582uumvJCNeY4z:cena": {
       "typ": "cena",
       "id": "rec582uumvJCNeY4z",
       "produkt": "Plakat Muted Abstract Shapes",
-      "cena": 322.99,
-      "od": "2026-11-18T23:35+01:00"
+      "cena": 341.99,
+      "od": "2026-12-02T00:41+01:00"
     },
     "rec66OTG00r16vw1Q:blad": {
       "typ": "blad",
@@ -113,13 +99,6 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "rec76qHJJFtdAiLPU:cena": {
-      "typ": "cena",
-      "id": "rec76qHJJFtdAiLPU",
-      "produkt": "Abażur Hila",
-      "cena": 190.34,
-      "od": "2026-11-30T17:41+01:00"
-    },
     "rec7AFSPg92pQORzr:blad": {
       "typ": "blad",
       "id": "rec7AFSPg92pQORzr",
@@ -138,15 +117,8 @@
       "typ": "cena",
       "id": "rec7Y2vRE94cNBD6t",
       "produkt": "Plakat Longing For France No.2",
-      "cena": 191.99,
-      "od": "2026-11-20T15:18+01:00"
-    },
-    "rec7tqG7PLDF7E412:cena": {
-      "typ": "cena",
-      "id": "rec7tqG7PLDF7E412",
-      "produkt": "Dywan Retro",
-      "cena": 521.0,
-      "od": "2026-11-18T23:35+01:00"
+      "cena": 255.99,
+      "od": "2026-12-02T00:41+01:00"
     },
     "rec7yPHJcyAY14q3h:blad": {
       "typ": "blad",
@@ -168,13 +140,6 @@
       "produkt": "Stolik pomocniczy ogrodowy okrągły Ø40 cm ze stali Yannik",
       "cena": 424.95,
       "od": "2026-11-24T16:47+01:00"
-    },
-    "rec8drHx3PVQLIDo9:cena": {
-      "typ": "cena",
-      "id": "rec8drHx3PVQLIDo9",
-      "produkt": "Panel gładki Japandi - Mocha Mousse L3D",
-      "cena": 158.86,
-      "od": "2026-11-18T23:35+01:00"
     },
     "rec92X4CEqRs9hvqx:cena": {
       "typ": "cena",
@@ -252,13 +217,6 @@
       "produkt": "Szafka RTV SKRA SKR16",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
-    },
-    "recByH29BJ8dpVVRW:cena": {
-      "typ": "cena",
-      "id": "recByH29BJ8dpVVRW",
-      "produkt": "Lampa stołowa Shiva",
-      "cena": 228.41,
-      "od": "2026-11-30T17:41+01:00"
     },
     "recByH29BJ8dpVVRW:malo": {
       "typ": "malo",
@@ -344,13 +302,6 @@
       "cena": 279.0,
       "od": "2026-11-22T14:31+01:00"
     },
-    "recF3kjGHnmv9n1Y6:cena": {
-      "typ": "cena",
-      "id": "recF3kjGHnmv9n1Y6",
-      "produkt": "Szafka RTV Desin na metalowych nogach 220 cm - kaszmir / dąb nagano",
-      "cena": 1485.0,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "recF9pTkZDmehc6Yr:blad": {
       "typ": "blad",
       "id": "recF9pTkZDmehc6Yr",
@@ -362,8 +313,8 @@
       "typ": "cena",
       "id": "recFHPfNHyAeH1gVJ",
       "produkt": "Stół Oda",
-      "cena": 1303.0,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 1739.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recFVIB2q9vUclNWC:blad": {
       "typ": "blad",
@@ -406,13 +357,6 @@
       "produkt": "Plakat Curiosity",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
-    },
-    "recGkihZlvPH9dQhw:cena": {
-      "typ": "cena",
-      "id": "recGkihZlvPH9dQhw",
-      "produkt": "Szafka RTV Desin 220 cm z metalowymi nogami - oliwka / dąb nagano",
-      "cena": 1485.0,
-      "od": "2026-11-18T23:35+01:00"
     },
     "recGweSGrPEAf8vFC:blad": {
       "typ": "blad",
@@ -495,8 +439,8 @@
       "typ": "cena",
       "id": "recJPZOA6atUOL2nn",
       "produkt": "Dziecięca szafka nocna Kiddy",
-      "cena": 327.27,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 414.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recJPZOA6atUOL2nn:malo": {
       "typ": "malo",
@@ -561,26 +505,12 @@
       "cena": 254.95,
       "od": "2026-11-23T17:00+01:00"
     },
-    "recNtU4lw3ugECiwk:cena": {
-      "typ": "cena",
-      "id": "recNtU4lw3ugECiwk",
-      "produkt": "Sofa 3-osobowa z funkcją spania Marsala",
-      "cena": null,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "recO0NTyFTaWdKUnL:cena": {
       "typ": "cena",
       "id": "recO0NTyFTaWdKUnL",
       "produkt": "Sofa Nanea - Rozkładana/ze schowkiem, wodoodporna, kremowa, trzyosobowa",
       "cena": 4656.0,
       "od": "2026-11-20T15:18+01:00"
-    },
-    "recO0NTyFTaWdKUnL:malo": {
-      "typ": "malo",
-      "id": "recO0NTyFTaWdKUnL",
-      "produkt": "Sofa Nanea - Rozkładana/ze schowkiem, wodoodporna, kremowa, trzyosobowa",
-      "cena": null,
-      "od": "2026-11-30T17:41+01:00"
     },
     "recOFikPtkLCX0UEP:cena": {
       "typ": "cena",
@@ -617,13 +547,6 @@
       "cena": 349.0,
       "od": "2026-11-18T23:35+01:00"
     },
-    "recPKEbfIv7c1pz9T:cena": {
-      "typ": "cena",
-      "id": "recPKEbfIv7c1pz9T",
-      "produkt": "Modułowa sofa narożna Sanremo",
-      "cena": null,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "recPSBPgEUXXrVL8U:blad": {
       "typ": "blad",
       "id": "recPSBPgEUXXrVL8U",
@@ -652,25 +575,11 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recRgEfoiFCc7Xoc4:cena": {
-      "typ": "cena",
-      "id": "recRgEfoiFCc7Xoc4",
-      "produkt": "Toaletka Desin 100 cm z szufladami i metalowymi nogami - kaszmir / dąb nagano",
-      "cena": 891.0,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "recRiIp72664HFzUg:cena": {
       "typ": "cena",
       "id": "recRiIp72664HFzUg",
       "produkt": "Nest Dywan shaggy Gobi kremowo-szary",
       "cena": 1200.0,
-      "od": "2026-11-18T23:35+01:00"
-    },
-    "recRtt1yTMHkzw7S1:cena": {
-      "typ": "cena",
-      "id": "recRtt1yTMHkzw7S1",
-      "produkt": "Toaletka Desin 100 cm z szufladami i metalowymi nogami - ceramic red / dąb nagano",
-      "cena": 891.0,
       "od": "2026-11-18T23:35+01:00"
     },
     "recS0j5t7IoKvD6yc:wycofany": {
@@ -679,13 +588,6 @@
       "produkt": "Krzesło biurowe DRYDEN Sztruks Jasnobeżowy",
       "cena": null,
       "od": "2026-11-20T15:18+01:00"
-    },
-    "recS9ZCjrsDrMQ90Y:cena": {
-      "typ": "cena",
-      "id": "recS9ZCjrsDrMQ90Y",
-      "produkt": "Półki zestaw Boss",
-      "cena": 110.25,
-      "od": "2026-11-27T15:54+01:00"
     },
     "recSROhKkVxZU01j7:cena": {
       "typ": "cena",
@@ -714,6 +616,13 @@
       "produkt": "Prostokątne lustro wiszące do toaletki Flana 702 Beżowe",
       "cena": null,
       "od": "2026-11-29T15:17+01:00"
+    },
+    "recUGcC2LPJrBuhKc:cena": {
+      "typ": "cena",
+      "id": "recUGcC2LPJrBuhKc",
+      "produkt": "Przewód szynowy - TRACER SET white VI 10596 TK Lighting",
+      "cena": 394.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recURXFiRMMWRjtFL:cena": {
       "typ": "cena",
@@ -764,13 +673,6 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recWDck3lWX2FMTuc:cena": {
-      "typ": "cena",
-      "id": "recWDck3lWX2FMTuc",
-      "produkt": "Montego Plakat",
-      "cena": 227.46,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "recWIFelhddwqdSb6:blad": {
       "typ": "blad",
       "id": "recWIFelhddwqdSb6",
@@ -784,13 +686,6 @@
       "produkt": "Yannik Stolik pomocniczy ogrodowy okrągły Ø40 cm ze stali Yannik",
       "cena": 254.95,
       "od": "2026-11-23T17:00+01:00"
-    },
-    "recWT7XaoXMAdkuNh:cena": {
-      "typ": "cena",
-      "id": "recWT7XaoXMAdkuNh",
-      "produkt": "Dywan Boho 1.0 Structa",
-      "cena": 1874.0,
-      "od": "2026-11-27T15:54+01:00"
     },
     "recX5mHkUigSPdtLd:blad": {
       "typ": "blad",
@@ -813,32 +708,11 @@
       "cena": 189.6,
       "od": "2026-11-23T17:00+01:00"
     },
-    "recY4EARCE6CaYme8:cena": {
-      "typ": "cena",
-      "id": "recY4EARCE6CaYme8",
-      "produkt": "Roleta rzymska Capri",
-      "cena": 225.51,
-      "od": "2026-11-30T17:41+01:00"
-    },
-    "recY5mF9aOXU5K8og:cena": {
-      "typ": "cena",
-      "id": "recY5mF9aOXU5K8og",
-      "produkt": "Puf Bouclé Alto",
-      "cena": 329.0,
-      "od": "2026-11-20T15:18+01:00"
-    },
     "recYnBppRzmxxgnwr:cena": {
       "typ": "cena",
       "id": "recYnBppRzmxxgnwr",
       "produkt": "Plakat Muted Organic Flow II",
       "cena": 125.99,
-      "od": "2026-11-20T15:18+01:00"
-    },
-    "recZFeoSJvDers9as:wycofany": {
-      "typ": "niedostepny",
-      "id": "recZFeoSJvDers9as",
-      "produkt": "Stolik VentanaZe szklanym blatem, brązowy",
-      "cena": null,
       "od": "2026-11-20T15:18+01:00"
     },
     "recZISHsjRKLfRqTJ:blad": {
@@ -876,20 +750,6 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recbAZ5S04IWdHfPS:cena": {
-      "typ": "cena",
-      "id": "recbAZ5S04IWdHfPS",
-      "produkt": "Sofa 3-osobowa z funkcją spania Marsala",
-      "cena": null,
-      "od": "2026-11-18T23:35+01:00"
-    },
-    "recbDmHQrINEGjgg1:cena": {
-      "typ": "cena",
-      "id": "recbDmHQrINEGjgg1",
-      "produkt": "Sofa Nanea",
-      "cena": 4941.75,
-      "od": "2026-11-30T17:41+01:00"
-    },
     "recbDmHQrINEGjgg1:malo": {
       "typ": "malo",
       "id": "recbDmHQrINEGjgg1",
@@ -924,13 +784,6 @@
       "produkt": "Original Modern Szafka RTV",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
-    },
-    "recc4O7h9pWIaJ1fg:cena": {
-      "typ": "cena",
-      "id": "recc4O7h9pWIaJ1fg",
-      "produkt": "Biurko Sierra",
-      "cena": 1667.0,
-      "od": "2026-11-27T15:54+01:00"
     },
     "reccyb9Awsn1mMHaI:blad": {
       "typ": "blad",
@@ -973,13 +826,6 @@
       "produkt": "Contemporary Greens No2 Plakat",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
-    },
-    "recf68p9oV3tGt8td:cena": {
-      "typ": "cena",
-      "id": "recf68p9oV3tGt8td",
-      "produkt": "Modułowa sofa narożna Sanremo",
-      "cena": null,
-      "od": "2026-11-18T23:35+01:00"
     },
     "recf8ZCGKSbiTVc6V:cena": {
       "typ": "cena",
@@ -1079,13 +925,6 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recjElTBHBf63siai:cena": {
-      "typ": "cena",
-      "id": "recjElTBHBf63siai",
-      "produkt": "Łóżko Firenze z pojemnikiem na pościel",
-      "cena": 3059.0,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "recjccbdDWtVkdgqf:cena": {
       "typ": "cena",
       "id": "recjccbdDWtVkdgqf",
@@ -1104,8 +943,8 @@
       "typ": "cena",
       "id": "reck0viVy0Tg3qB4f",
       "produkt": "Konsola QianoZ litego drewna akacjowego, brązowa",
-      "cena": 1169.25,
-      "od": "2026-11-30T17:41+01:00"
+      "cena": 1559.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "reckgocc9wdJqRqGa:cena": {
       "typ": "cena",
@@ -1132,8 +971,8 @@
       "typ": "cena",
       "id": "reclyItIc5rh39oQT",
       "produkt": "Dziecięcy dywan do zabawy Happy Jumps",
-      "cena": 172.79,
-      "od": "2026-11-28T15:10+01:00"
+      "cena": 191.99,
+      "od": "2026-12-02T00:41+01:00"
     },
     "reclyItIc5rh39oQT:malo": {
       "typ": "malo",
@@ -1141,13 +980,6 @@
       "produkt": "Dziecięcy dywan do zabawy Happy Jumps",
       "cena": null,
       "od": "2026-11-22T14:31+01:00"
-    },
-    "recmDCOvaFtjRzChl:cena": {
-      "typ": "cena",
-      "id": "recmDCOvaFtjRzChl",
-      "produkt": "Łóżko Firenze z pojemnikiem na pościel",
-      "cena": 3059.0,
-      "od": "2026-11-18T23:35+01:00"
     },
     "recmhoPydVVnboJuZ:cena": {
       "typ": "cena",
@@ -1174,8 +1006,8 @@
       "typ": "cena",
       "id": "recn4WFZyatmjRJ7Y",
       "produkt": "Plakat Scribble",
-      "cena": 95.99,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 111.99,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recnKRW3LUzr91mni:blad": {
       "typ": "blad",
@@ -1209,8 +1041,8 @@
       "typ": "cena",
       "id": "recnSEeBOOtC1cUbQ",
       "produkt": "Dywan Verona",
-      "cena": 485.8,
-      "od": "2026-11-18T23:35+01:00"
+      "cena": 694.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recnSEeBOOtC1cUbQ:malo": {
       "typ": "malo",
@@ -1230,8 +1062,15 @@
       "typ": "cena",
       "id": "reco98KLaYgh8xeMI",
       "produkt": "Biurko Sierra",
-      "cena": 1740.0,
-      "od": "2026-11-18T23:35+01:00"
+      "cena": 1848.0,
+      "od": "2026-12-02T00:41+01:00"
+    },
+    "reco98KLaYgh8xeMI:malo": {
+      "typ": "malo",
+      "id": "reco98KLaYgh8xeMI",
+      "produkt": "Biurko Sierra",
+      "cena": null,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recogKO3vB4Gg5GO0:cena": {
       "typ": "cena",
@@ -1251,8 +1090,8 @@
       "typ": "cena",
       "id": "recpk7OL3w9ySOjzm",
       "produkt": "Stolik YubaMetalowy, jasnoszary",
-      "cena": 516.0,
-      "od": "2026-11-18T23:35+01:00"
+      "cena": 834.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recpk7OL3w9ySOjzm:malo": {
       "typ": "malo",
@@ -1300,8 +1139,8 @@
       "typ": "cena",
       "id": "recqalEvubbfdmkkv",
       "produkt": "Biurko dziecięce Kiddy",
-      "cena": 824.0,
-      "od": "2026-11-27T15:54+01:00"
+      "cena": 1049.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recqalEvubbfdmkkv:malo": {
       "typ": "malo",
@@ -1328,8 +1167,8 @@
       "typ": "cena",
       "id": "recqxKQvPYmgnJus2",
       "produkt": "Stolik YubaMetalowy, czarny",
-      "cena": 613.0,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 834.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recrNWnYkX2WSUm5Y:cena": {
       "typ": "cena",
@@ -1408,13 +1247,6 @@
       "cena": 339.0,
       "od": "2026-11-22T14:31+01:00"
     },
-    "recuNMJ6NxWwLn7i9:cena": {
-      "typ": "cena",
-      "id": "recuNMJ6NxWwLn7i9",
-      "produkt": "Półki zestaw Boss",
-      "cena": 128.48,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "recuYBIUgkZkA2nNZ:blad": {
       "typ": "blad",
       "id": "recuYBIUgkZkA2nNZ",
@@ -1440,8 +1272,8 @@
       "typ": "cena",
       "id": "recvtNt5mTP6iQyVe",
       "produkt": "Liva - białe/ Krzesło tapicerowane w tkaninie boucle w kolorze białym",
-      "cena": 199.0,
-      "od": "2026-11-18T23:35+01:00"
+      "cena": 229.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recvue036WTWVM3ow:blad": {
       "typ": "blad",
@@ -1475,8 +1307,8 @@
       "typ": "cena",
       "id": "recxzwovQSmIjuZWZ",
       "produkt": "Dywan GreenwichTkany ręcznie, wełniany, bez włosia, ciemnozielony",
-      "cena": 996.0,
-      "od": "2026-11-27T15:54+01:00"
+      "cena": 1329.0,
+      "od": "2026-12-02T00:41+01:00"
     },
     "recy6nfUFmvk5fpxv:blad": {
       "typ": "blad",
@@ -1522,143 +1354,154 @@
     }
   },
   "bledy": {
-    "rec0ATbGJiHumKXYR": 1,
-    "rec0m5anFVczjFBDo": 1,
-    "rec1wLAwEYuAwvTMP": 12,
-    "rec21Uqom3ckDkCbn": 1,
-    "rec2y9kaofwbpOBYe": 1,
-    "rec3lKdp4CQAt1zyn": 12,
-    "rec4kkIFqPuiLxMqH": 12,
-    "rec5Do2uYbAQ57euy": 1,
-    "rec66OTG00r16vw1Q": 12,
-    "rec68AzPxxpXEhQjR": 1,
-    "rec6i4EuVR4CGiJc5": 12,
-    "rec6r95LhXVBNECgX": 12,
-    "rec7AFSPg92pQORzr": 12,
-    "rec7yPHJcyAY14q3h": 12,
-    "rec8UdYlwpFZjaC07": 1,
-    "rec8XxcRXTgzmlBMq": 12,
-    "rec99TEBbVeO4YKlj": 1,
-    "rec9PRLh2zity50OO": 12,
-    "rec9ucVvUJwkji2zB": 12,
-    "rec9vaHAbQz9BRYbr": 12,
-    "recAIaas5zRNaYKUi": 12,
-    "recAnOQlfTJpcfzTu": 12,
-    "recBc1Z0L2ywC7jgp": 12,
-    "recBdCx8YnegelDlc": 12,
-    "recBoTB2Dqpqere5T": 1,
-    "recBw01TNYJ35wgxj": 1,
-    "recCDUIS9SUkLEhgM": 1,
-    "recCZuGfQWSsDpQL1": 12,
-    "recCjU2HJR9gRf9PQ": 1,
-    "recCkgV8LYhrlWj3l": 1,
-    "recCqCZA5zj4kv8ir": 12,
-    "recDHS40JhdlnwqOf": 12,
-    "recDQvMZOT07J2lR7": 1,
-    "recDz2IIratknSPaj": 12,
-    "recECOvudpFMfR415": 12,
-    "recEIvXkPK9Cov4Ax": 12,
-    "recF9pTkZDmehc6Yr": 12,
-    "recFNCgYjj42iuqp3": 1,
-    "recFVIB2q9vUclNWC": 12,
-    "recFcYgemjyByifdl": 1,
-    "recGJtc0zmgwEXZNI": 12,
-    "recGNXYSt3qIdQZLA": 1,
-    "recGXFdOAG9RELiKe": 12,
-    "recGZOliFqj6Uss07": 12,
-    "recGweSGrPEAf8vFC": 12,
-    "recHA03atJGVePjaE": 12,
-    "recHVqcZHzhfGOaap": 12,
-    "recIDWdvVwDsKG29M": 1,
-    "recIT7sUu20ey5O48": 1,
-    "recIVb2sFvTo3JfPR": 12,
-    "recIcsTemfu1gNMaB": 12,
-    "recInBCiQ0POh6FdW": 12,
-    "recJ1seJQmgG4hY9M": 12,
-    "recJDEpRxotyDOPJk": 1,
-    "recJTTWqDd6LnkIe4": 12,
-    "recJfvO7YN3baCj3C": 1,
-    "recKUu9donZgVRnqN": 12,
-    "recKVx43EGNVABXy4": 12,
-    "recMa87nWr9jYwKj7": 12,
-    "recN6s2wIdUvLXMSv": 12,
-    "recOtsWi7XMoQV294": 1,
-    "recPSBPgEUXXrVL8U": 12,
-    "recPUnoAuq33ApOTz": 1,
-    "recQQ0uGxRH81870k": 1,
-    "recQwitbYB6wFIVz3": 1,
-    "recR5w4hhCCKEUSRd": 12,
-    "recT7SeFqeYOcTwer": 1,
-    "recTLdhyCrhJb7Ztw": 1,
-    "recTYy244yE1DbMpw": 4,
-    "recTpXpvrhb8NyXrj": 1,
-    "recTs9FiBkoNubD5Q": 1,
-    "recUp9fJw7f22aLK5": 12,
-    "recVbdS0RXsRuY3St": 1,
-    "recVu9J7tGHQLKmSk": 12,
-    "recW8ZZ185VM8xrBh": 12,
-    "recWIFelhddwqdSb6": 12,
-    "recWUej6mTr0LgtQU": 1,
-    "recWpMGBiux9TFJsJ": 1,
-    "recX5mHkUigSPdtLd": 12,
-    "recX9T3ecSr6ICViI": 12,
-    "recZISHsjRKLfRqTJ": 12,
-    "recZyqKf5I03Nert9": 12,
-    "reca40eSp6qTHaiUL": 1,
-    "recaoXlgEbPVhC0bk": 12,
-    "recb0jcD94NrsIc9w": 1,
-    "recb7MltD4m6eHNHi": 12,
-    "recbdY6T2aPbZkcB2": 1,
-    "recc3yy5i7aRZMG0W": 12,
-    "reccyb9Awsn1mMHaI": 12,
-    "recdYDywZG1NaG49O": 12,
-    "recdsTc3xyzymkb3R": 1,
-    "rece5RPC4FhoNnN3i": 12,
-    "rece7cHFjA9hE0vOU": 1,
-    "rece9ckEXDsKHv8AX": 1,
-    "receLiB901S5DgVAw": 12,
-    "recejY3pTVQRhwai4": 1,
-    "recf1GQlWDOskIBI2": 12,
-    "recfJTHekbySFAOZC": 1,
-    "recfci3wzfNMSi6d0": 12,
-    "recgNIxgb26HFNqq6": 1,
-    "recgcdT2diL8xw3IO": 1,
-    "recgiT3lXfMpoKFV3": 12,
-    "rechB2I8dkhhj3E24": 12,
-    "rechC5kidr5eNaNvZ": 12,
-    "rechiHNo5IvedXIJ3": 12,
-    "recipGKjqR8Xd2gQE": 12,
-    "recissiiDagPHknSU": 1,
-    "recjmsQan5UGsSAzr": 12,
-    "reclcCY8uH1NBiHAK": 8,
-    "reclrmleU5LZQEiRZ": 1,
-    "recnJHzAMQ8lNT7J4": 1,
-    "recnKRW3LUzr91mni": 12,
-    "recnLmzWmGIyyaA02": 12,
-    "recnNCjU0DZdxFZmw": 1,
-    "recpSaGCJDSFg4zBk": 1,
-    "recqR1uYEzPoIfesI": 12,
-    "recqkE4I2M8uiwYQh": 12,
-    "recqkutVlKiLEad52": 12,
-    "recr1LmkV33nwM1Mr": 1,
-    "recrzBoY5qyiSB6IR": 1,
-    "recrzExhFoO3hfXgB": 1,
-    "recsSDWWnCJZRiKsQ": 12,
-    "recsXu5x1ZAKOJxlt": 4,
-    "rectMPPyvcV0mL7U3": 12,
-    "rectMbhXlVjPbw3Z2": 12,
-    "rectQMreXnQHl03eX": 1,
-    "recuYBIUgkZkA2nNZ": 12,
-    "recuki6LUAf7UrvPp": 1,
-    "recvFSCQYVNK8xedu": 12,
-    "recvpRLLuFM5cA04U": 12,
-    "recvue036WTWVM3ow": 12,
-    "recwzfGi97ns3x511": 1,
-    "recx6QvC0PtGZDfzQ": 1,
-    "recy6nfUFmvk5fpxv": 12,
-    "recyjb1yL34HvlmE1": 1,
-    "reczCAKRRxOJacHSM": 1,
-    "reczR8eINO0UucFj9": 12
+    "rec0ATbGJiHumKXYR": 2,
+    "rec0m5anFVczjFBDo": 2,
+    "rec1wLAwEYuAwvTMP": 13,
+    "rec21Uqom3ckDkCbn": 2,
+    "rec2y9kaofwbpOBYe": 2,
+    "rec3lKdp4CQAt1zyn": 13,
+    "rec4kkIFqPuiLxMqH": 13,
+    "rec5Do2uYbAQ57euy": 2,
+    "rec66OTG00r16vw1Q": 13,
+    "rec68AzPxxpXEhQjR": 2,
+    "rec6i4EuVR4CGiJc5": 13,
+    "rec6r95LhXVBNECgX": 13,
+    "rec7AFSPg92pQORzr": 13,
+    "rec7yPHJcyAY14q3h": 13,
+    "rec8UdYlwpFZjaC07": 2,
+    "rec8XxcRXTgzmlBMq": 13,
+    "rec99TEBbVeO4YKlj": 2,
+    "rec9PRLh2zity50OO": 13,
+    "rec9ucVvUJwkji2zB": 13,
+    "rec9vaHAbQz9BRYbr": 13,
+    "recAIaas5zRNaYKUi": 13,
+    "recAnOQlfTJpcfzTu": 13,
+    "recBc1Z0L2ywC7jgp": 13,
+    "recBdCx8YnegelDlc": 13,
+    "recBoTB2Dqpqere5T": 2,
+    "recBw01TNYJ35wgxj": 2,
+    "recCDUIS9SUkLEhgM": 2,
+    "recCZuGfQWSsDpQL1": 13,
+    "recCjU2HJR9gRf9PQ": 2,
+    "recCkgV8LYhrlWj3l": 2,
+    "recCqCZA5zj4kv8ir": 13,
+    "recDHS40JhdlnwqOf": 13,
+    "recDQvMZOT07J2lR7": 2,
+    "recDz2IIratknSPaj": 13,
+    "recECOvudpFMfR415": 13,
+    "recEIvXkPK9Cov4Ax": 13,
+    "recETRYIAvD5UwMQX": 1,
+    "recF9pTkZDmehc6Yr": 13,
+    "recFNCgYjj42iuqp3": 2,
+    "recFVIB2q9vUclNWC": 13,
+    "recFcYgemjyByifdl": 2,
+    "recGJtc0zmgwEXZNI": 13,
+    "recGNXYSt3qIdQZLA": 2,
+    "recGXFdOAG9RELiKe": 13,
+    "recGZOliFqj6Uss07": 13,
+    "recGweSGrPEAf8vFC": 13,
+    "recHA03atJGVePjaE": 13,
+    "recHVqcZHzhfGOaap": 13,
+    "recIDWdvVwDsKG29M": 2,
+    "recIT7sUu20ey5O48": 2,
+    "recIVb2sFvTo3JfPR": 13,
+    "recIcsTemfu1gNMaB": 13,
+    "recInBCiQ0POh6FdW": 13,
+    "recJ1seJQmgG4hY9M": 13,
+    "recJDEpRxotyDOPJk": 2,
+    "recJTTWqDd6LnkIe4": 13,
+    "recJfvO7YN3baCj3C": 2,
+    "recKUu9donZgVRnqN": 13,
+    "recKVx43EGNVABXy4": 13,
+    "recMa87nWr9jYwKj7": 13,
+    "recN6s2wIdUvLXMSv": 13,
+    "recOtsWi7XMoQV294": 2,
+    "recPSBPgEUXXrVL8U": 13,
+    "recPUnoAuq33ApOTz": 2,
+    "recQQ0uGxRH81870k": 2,
+    "recQlGfNS2lmtEddx": 1,
+    "recQwitbYB6wFIVz3": 2,
+    "recR5w4hhCCKEUSRd": 13,
+    "recT7SeFqeYOcTwer": 2,
+    "recTLdhyCrhJb7Ztw": 2,
+    "recTVJZBKiKtRN0UV": 1,
+    "recTYy244yE1DbMpw": 5,
+    "recTiDURGB0Hy8ECV": 1,
+    "recTpXpvrhb8NyXrj": 2,
+    "recTs9FiBkoNubD5Q": 2,
+    "recUp9fJw7f22aLK5": 13,
+    "recVbdS0RXsRuY3St": 2,
+    "recVu9J7tGHQLKmSk": 13,
+    "recW8ZZ185VM8xrBh": 13,
+    "recWIFelhddwqdSb6": 13,
+    "recWUej6mTr0LgtQU": 2,
+    "recWpMGBiux9TFJsJ": 2,
+    "recX5mHkUigSPdtLd": 13,
+    "recX9T3ecSr6ICViI": 13,
+    "recXCHi63oekzNuMM": 1,
+    "recZISHsjRKLfRqTJ": 13,
+    "recZyqKf5I03Nert9": 13,
+    "reca40eSp6qTHaiUL": 2,
+    "recaoXlgEbPVhC0bk": 13,
+    "recb0jcD94NrsIc9w": 2,
+    "recb7MltD4m6eHNHi": 13,
+    "recbdY6T2aPbZkcB2": 2,
+    "recc2aau1dVmxgNCh": 1,
+    "recc3yy5i7aRZMG0W": 13,
+    "reccyb9Awsn1mMHaI": 13,
+    "recdYDywZG1NaG49O": 13,
+    "recdsTc3xyzymkb3R": 2,
+    "rece5RPC4FhoNnN3i": 13,
+    "rece7cHFjA9hE0vOU": 2,
+    "rece9ckEXDsKHv8AX": 2,
+    "receLiB901S5DgVAw": 13,
+    "recejY3pTVQRhwai4": 2,
+    "recf1GQlWDOskIBI2": 13,
+    "recfJTHekbySFAOZC": 2,
+    "recfci3wzfNMSi6d0": 13,
+    "recgNIxgb26HFNqq6": 2,
+    "recgcdT2diL8xw3IO": 2,
+    "recgiT3lXfMpoKFV3": 13,
+    "rechB2I8dkhhj3E24": 13,
+    "rechC5kidr5eNaNvZ": 13,
+    "rechiHNo5IvedXIJ3": 13,
+    "recipGKjqR8Xd2gQE": 13,
+    "recissiiDagPHknSU": 2,
+    "recjmsQan5UGsSAzr": 13,
+    "reclUFRtLOjnzn0lS": 1,
+    "reclcCY8uH1NBiHAK": 9,
+    "reclrmleU5LZQEiRZ": 2,
+    "recnJHzAMQ8lNT7J4": 2,
+    "recnKRW3LUzr91mni": 13,
+    "recnLmzWmGIyyaA02": 13,
+    "recnNCjU0DZdxFZmw": 2,
+    "recpSaGCJDSFg4zBk": 2,
+    "recpV0ReurRBwEUH0": 1,
+    "recqR1uYEzPoIfesI": 13,
+    "recqkE4I2M8uiwYQh": 13,
+    "recqkutVlKiLEad52": 13,
+    "recr1LmkV33nwM1Mr": 2,
+    "recrzBoY5qyiSB6IR": 2,
+    "recrzExhFoO3hfXgB": 2,
+    "recsSDWWnCJZRiKsQ": 13,
+    "recsXu5x1ZAKOJxlt": 5,
+    "rectMPPyvcV0mL7U3": 13,
+    "rectMbhXlVjPbw3Z2": 13,
+    "rectQMreXnQHl03eX": 2,
+    "recu5SkgvyNGzWhvO": 1,
+    "recuKrAHBv1rFgOYk": 1,
+    "recuYBIUgkZkA2nNZ": 13,
+    "recuki6LUAf7UrvPp": 2,
+    "recut7857w8dY0xpq": 1,
+    "recvFSCQYVNK8xedu": 13,
+    "recvpRLLuFM5cA04U": 13,
+    "recvue036WTWVM3ow": 13,
+    "recwzfGi97ns3x511": 2,
+    "recx6QvC0PtGZDfzQ": 2,
+    "recy6nfUFmvk5fpxv": 13,
+    "recyjb1yL34HvlmE1": 2,
+    "reczCAKRRxOJacHSM": 2,
+    "reczR8eINO0UucFj9": 13
   },
   "podejrzane": {
     "rec0TApe9Ge0ERHqi": 2,
@@ -1666,7 +1509,6 @@
     "recOQ5hzsMNB8EaZK": 2,
     "recQkSdcHOewZ3Nvk": 2,
     "recS0j5t7IoKvD6yc": 2,
-    "recZFeoSJvDers9as": 2,
     "recZiAKvD2iaDWno8": 1,
     "recbEcwNfJrjSJjzo": 2,
     "recby5ORUUbtkMlUy": 1,
@@ -1765,14 +1607,6 @@
       "odrzucone": [],
       "blad": false,
       "data": "2026-11-21T14:38+01:00",
-      "proby": 1
-    },
-    "recZFeoSJvDers9as": {
-      "propozycje": [],
-      "uwagi": "Nie znalazłem żadnej pewnej propozycji. Szukałem stolika pomocniczego podobnego do oryginału: rama z giętej rury w kolorze złotym/mosiężnym, w stylu Bauhaus, z płozami. Blat kwadratowy z przydymionego, brązowego szkła, wymiary ok. 40x50x45 cm, cena ok. 240–440 zł. Sprawdziłem Westwing, Beliani, Sklum, BRW, Allegro, Lectus24 i zapytania ogólne. Wyniki:\n1) Ten sam model (Leitmotiv Ventana, kod LM2331, wersja brązowa „mocha” LM2331BR) wystawia na Allegro sprzedawca pt-store. Wyszukiwarka pokazała cenę ok. 139 zł, ale strony Allegro nie otworzyły się (timeout). Nie potwierdziłem więc oferty, ceny ani dostępności i nie podaję linku. Warto, żeby architekt ręcznie wyszukał na Allegro „Leitmotiv Ventana LM2331BR”, bo to byłby idealny zamiennik.\n2) Na Beliani podobne stoliki są niedostępne: BEVERLY (złoty, szkło, 40x40x55), CRYSTAL (złoty, szkło, 40x40x52), CALDERA (szkło złoty brąz, okrągły) i ALSEA. Lectus24 Lunno (szkło dymione, złote nogi) jest wyprzedany.\n3) Na BRW jest dostępny „Stolik kawowy szklany złoty glamour” (ML-4251682201490, 407 zł, 40x40x52 cm) od Beliani: https://www.brw.pl/stolik-pomocniczy-szklany-kwadratowy-glamour-zloty,63188. Strona nie podaje jednak materiału, kształtu ramy ani koloru szkła. Najpewniej to Beliani CRYSTAL z przezroczystym szkłem w stylu glamour, a nie przydymiony stolik z rurką w stylu Bauhaus. Dlatego nie umieszczam go jako pewnej propozycji.\n4) Westwing (kolekcja Leitmotiv, kategoria kwadratowe i brązowe) i Sklum (Eliana, cały ze szkła) nie mają modelu z rurkową ramą i przydymionym szkłem.",
-      "odrzucone": [],
-      "blad": false,
-      "data": "2026-11-21T14:43+01:00",
       "proby": 1
     },
     "recZiAKvD2iaDWno8": {
@@ -1973,5 +1807,5 @@
       "proby": 1
     }
   },
-  "ostatni_mail": "2026-11-30"
+  "ostatni_mail": "2026-12-02"
 }
