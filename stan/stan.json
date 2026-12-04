@@ -15,6 +15,13 @@
       "cena": null,
       "od": "2026-11-20T15:18+01:00"
     },
+    "rec0cbgGKHdftNFgr:cena": {
+      "typ": "cena",
+      "id": "rec0cbgGKHdftNFgr",
+      "produkt": "Kabel do lamp wiszących Fulvia",
+      "cena": 56.95,
+      "od": "2026-12-04T07:01+01:00"
+    },
     "rec1DCNqOTafYC2Is:cena": {
       "typ": "cena",
       "id": "rec1DCNqOTafYC2Is",
@@ -99,6 +106,13 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
+    "rec76qHJJFtdAiLPU:cena": {
+      "typ": "cena",
+      "id": "rec76qHJJFtdAiLPU",
+      "produkt": "Abażur Hila",
+      "cena": 215.72,
+      "od": "2026-12-04T07:01+01:00"
+    },
     "rec7AFSPg92pQORzr:blad": {
       "typ": "blad",
       "id": "rec7AFSPg92pQORzr",
@@ -119,6 +133,13 @@
       "produkt": "Plakat Longing For France No.2",
       "cena": 255.99,
       "od": "2026-12-02T00:41+01:00"
+    },
+    "rec7tqG7PLDF7E412:cena": {
+      "typ": "cena",
+      "id": "rec7tqG7PLDF7E412",
+      "produkt": "Dywan Retro",
+      "cena": 636.65,
+      "od": "2026-12-04T07:01+01:00"
     },
     "rec7yPHJcyAY14q3h:blad": {
       "typ": "blad",
@@ -218,6 +239,13 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
+    "recByH29BJ8dpVVRW:cena": {
+      "typ": "cena",
+      "id": "recByH29BJ8dpVVRW",
+      "produkt": "Lampa stołowa Shiva",
+      "cena": 258.87,
+      "od": "2026-12-04T07:01+01:00"
+    },
     "recByH29BJ8dpVVRW:malo": {
       "typ": "malo",
       "id": "recByH29BJ8dpVVRW",
@@ -313,8 +341,8 @@
       "typ": "cena",
       "id": "recFHPfNHyAeH1gVJ",
       "produkt": "Stół Oda",
-      "cena": 1739.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 1478.15,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recFVIB2q9vUclNWC:blad": {
       "typ": "blad",
@@ -425,8 +453,8 @@
       "typ": "cena",
       "id": "recJPZOA6atUOL2nn",
       "produkt": "Dziecięca szafka nocna Kiddy",
-      "cena": 414.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 351.9,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recJPZOA6atUOL2nn:malo": {
       "typ": "malo",
@@ -526,6 +554,13 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
+    "recPWhLx3bO1s7n6P:cena": {
+      "typ": "cena",
+      "id": "recPWhLx3bO1s7n6P",
+      "produkt": "Vena Szafka nocna z szufladami, bordowa/brązowa, zaokrąglona, glossy",
+      "cena": 559.0,
+      "od": "2026-12-04T07:01+01:00"
+    },
     "recQkSdcHOewZ3Nvk:wycofany": {
       "typ": "niedostepny",
       "id": "recQkSdcHOewZ3Nvk",
@@ -560,6 +595,13 @@
       "produkt": "Krzesło biurowe DRYDEN Sztruks Jasnobeżowy",
       "cena": null,
       "od": "2026-11-20T15:18+01:00"
+    },
+    "recS9ZCjrsDrMQ90Y:cena": {
+      "typ": "cena",
+      "id": "recS9ZCjrsDrMQ90Y",
+      "produkt": "Półki zestaw Boss",
+      "cena": 124.95,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recSROhKkVxZU01j7:cena": {
       "typ": "cena",
@@ -652,6 +694,13 @@
       "cena": 254.95,
       "od": "2026-11-23T17:00+01:00"
     },
+    "recWT7XaoXMAdkuNh:cena": {
+      "typ": "cena",
+      "id": "recWT7XaoXMAdkuNh",
+      "produkt": "Dywan Boho 1.0 Structa",
+      "cena": 2124.15,
+      "od": "2026-12-04T07:01+01:00"
+    },
     "recX5mHkUigSPdtLd:blad": {
       "typ": "blad",
       "id": "recX5mHkUigSPdtLd",
@@ -679,6 +728,13 @@
       "produkt": "Plakat Muted Organic Flow II",
       "cena": 125.99,
       "od": "2026-11-20T15:18+01:00"
+    },
+    "recZFeoSJvDers9as:cena": {
+      "typ": "cena",
+      "id": "recZFeoSJvDers9as",
+      "produkt": "Stolik VentanaZe szklanym blatem, brązowy",
+      "cena": 286.45,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recZISHsjRKLfRqTJ:blad": {
       "typ": "blad",
@@ -715,6 +771,13 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
+    "recbDmHQrINEGjgg1:cena": {
+      "typ": "cena",
+      "id": "recbDmHQrINEGjgg1",
+      "produkt": "Sofa Nanea",
+      "cena": 5600.65,
+      "od": "2026-12-04T07:01+01:00"
+    },
     "recbDmHQrINEGjgg1:malo": {
       "typ": "malo",
       "id": "recbDmHQrINEGjgg1",
@@ -749,6 +812,13 @@
       "produkt": "Original Modern Szafka RTV",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
+    },
+    "recc4O7h9pWIaJ1fg:cena": {
+      "typ": "cena",
+      "id": "recc4O7h9pWIaJ1fg",
+      "produkt": "Biurko Sierra",
+      "cena": 1889.55,
+      "od": "2026-12-04T07:01+01:00"
     },
     "reccyb9Awsn1mMHaI:blad": {
       "typ": "blad",
@@ -894,8 +964,8 @@
       "typ": "cena",
       "id": "reck0viVy0Tg3qB4f",
       "produkt": "Konsola QianoZ litego drewna akacjowego, brązowa",
-      "cena": 1559.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 1325.15,
+      "od": "2026-12-04T07:01+01:00"
     },
     "reckgocc9wdJqRqGa:cena": {
       "typ": "cena",
@@ -917,13 +987,6 @@
       "produkt": "Uchwyt drewniany HALF dąb",
       "cena": 27.64,
       "od": "2026-11-22T14:31+01:00"
-    },
-    "reclyItIc5rh39oQT:cena": {
-      "typ": "cena",
-      "id": "reclyItIc5rh39oQT",
-      "produkt": "Dziecięcy dywan do zabawy Happy Jumps",
-      "cena": 191.99,
-      "od": "2026-12-02T00:41+01:00"
     },
     "reclyItIc5rh39oQT:malo": {
       "typ": "malo",
@@ -985,8 +1048,8 @@
       "typ": "cena",
       "id": "recnSEeBOOtC1cUbQ",
       "produkt": "Dywan Verona",
-      "cena": 694.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 589.9,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recnSEeBOOtC1cUbQ:malo": {
       "typ": "malo",
@@ -1016,6 +1079,13 @@
       "cena": null,
       "od": "2026-12-02T00:41+01:00"
     },
+    "recoN0C0bogWbOLBk:cena": {
+      "typ": "cena",
+      "id": "recoN0C0bogWbOLBk",
+      "produkt": "Vena Szafka nocna z szufladami, zielona/szara, zaokrąglona, glossy",
+      "cena": 539.0,
+      "od": "2026-12-04T07:01+01:00"
+    },
     "recogKO3vB4Gg5GO0:cena": {
       "typ": "cena",
       "id": "recogKO3vB4Gg5GO0",
@@ -1034,8 +1104,8 @@
       "typ": "cena",
       "id": "recpk7OL3w9ySOjzm",
       "produkt": "Stolik YubaMetalowy, jasnoszary",
-      "cena": 834.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 708.9,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recpk7OL3w9ySOjzm:malo": {
       "typ": "malo",
@@ -1076,8 +1146,8 @@
       "typ": "cena",
       "id": "recqalEvubbfdmkkv",
       "produkt": "Biurko dziecięce Kiddy",
-      "cena": 1049.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 891.65,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recqalEvubbfdmkkv:malo": {
       "typ": "malo",
@@ -1104,8 +1174,8 @@
       "typ": "cena",
       "id": "recqxKQvPYmgnJus2",
       "produkt": "Stolik YubaMetalowy, czarny",
-      "cena": 834.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 708.9,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recrNWnYkX2WSUm5Y:cena": {
       "typ": "cena",
@@ -1177,6 +1247,13 @@
       "cena": 339.0,
       "od": "2026-11-22T14:31+01:00"
     },
+    "recuNMJ6NxWwLn7i9:cena": {
+      "typ": "cena",
+      "id": "recuNMJ6NxWwLn7i9",
+      "produkt": "Półki zestaw Boss",
+      "cena": 124.1,
+      "od": "2026-12-04T07:01+01:00"
+    },
     "recuYBIUgkZkA2nNZ:blad": {
       "typ": "blad",
       "id": "recuYBIUgkZkA2nNZ",
@@ -1230,8 +1307,8 @@
       "typ": "cena",
       "id": "recxzwovQSmIjuZWZ",
       "produkt": "Dywan GreenwichTkany ręcznie, wełniany, bez włosia, ciemnozielony",
-      "cena": 1329.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 1129.65,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recy6nfUFmvk5fpxv:blad": {
       "typ": "blad",
@@ -1239,6 +1316,13 @@
       "produkt": "Sketchbook Dog Plakat",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
+    },
+    "recyAb29BoW4uROwf:cena": {
+      "typ": "cena",
+      "id": "recyAb29BoW4uROwf",
+      "produkt": "Puf z aksamitu Alto",
+      "cena": 319.0,
+      "od": "2026-12-04T07:01+01:00"
     },
     "recyM6ifiWL7g0cZA:cena": {
       "typ": "cena",
@@ -1270,98 +1354,88 @@
     }
   },
   "bledy": {
-    "rec1wLAwEYuAwvTMP": 14,
-    "rec3lKdp4CQAt1zyn": 14,
-    "rec4kkIFqPuiLxMqH": 14,
-    "rec66OTG00r16vw1Q": 14,
-    "rec6i4EuVR4CGiJc5": 14,
-    "rec6r95LhXVBNECgX": 14,
-    "rec7AFSPg92pQORzr": 14,
-    "rec7yPHJcyAY14q3h": 14,
-    "rec8XxcRXTgzmlBMq": 14,
-    "rec9PRLh2zity50OO": 14,
-    "rec9ucVvUJwkji2zB": 14,
-    "rec9vaHAbQz9BRYbr": 14,
-    "recAIaas5zRNaYKUi": 14,
-    "recAnOQlfTJpcfzTu": 14,
-    "recBc1Z0L2ywC7jgp": 14,
-    "recBdCx8YnegelDlc": 14,
-    "recCZuGfQWSsDpQL1": 14,
-    "recCqCZA5zj4kv8ir": 14,
-    "recDHS40JhdlnwqOf": 14,
-    "recDz2IIratknSPaj": 14,
-    "recECOvudpFMfR415": 14,
-    "recEIvXkPK9Cov4Ax": 14,
-    "recETRYIAvD5UwMQX": 2,
-    "recF9pTkZDmehc6Yr": 14,
-    "recFVIB2q9vUclNWC": 14,
-    "recGJtc0zmgwEXZNI": 14,
-    "recGXFdOAG9RELiKe": 14,
-    "recGZOliFqj6Uss07": 14,
-    "recGweSGrPEAf8vFC": 14,
-    "recHA03atJGVePjaE": 14,
-    "recHVqcZHzhfGOaap": 14,
-    "recIVb2sFvTo3JfPR": 14,
-    "recIcsTemfu1gNMaB": 14,
-    "recInBCiQ0POh6FdW": 14,
-    "recJ1seJQmgG4hY9M": 14,
-    "recJTTWqDd6LnkIe4": 14,
-    "recKUu9donZgVRnqN": 14,
-    "recKVx43EGNVABXy4": 14,
-    "recMa87nWr9jYwKj7": 14,
-    "recN6s2wIdUvLXMSv": 14,
-    "recPSBPgEUXXrVL8U": 14,
-    "recQlGfNS2lmtEddx": 2,
-    "recR5w4hhCCKEUSRd": 14,
-    "recTVJZBKiKtRN0UV": 2,
-    "recTYy244yE1DbMpw": 6,
-    "recTiDURGB0Hy8ECV": 2,
-    "recUp9fJw7f22aLK5": 14,
-    "recVu9J7tGHQLKmSk": 14,
-    "recW8ZZ185VM8xrBh": 14,
-    "recWIFelhddwqdSb6": 14,
-    "recX5mHkUigSPdtLd": 14,
-    "recX9T3ecSr6ICViI": 14,
-    "recXCHi63oekzNuMM": 2,
-    "recZISHsjRKLfRqTJ": 14,
-    "recZyqKf5I03Nert9": 14,
-    "recaoXlgEbPVhC0bk": 14,
-    "recb7MltD4m6eHNHi": 14,
-    "recc2aau1dVmxgNCh": 2,
-    "recc3yy5i7aRZMG0W": 14,
-    "reccyb9Awsn1mMHaI": 14,
-    "recdYDywZG1NaG49O": 14,
-    "rece5RPC4FhoNnN3i": 14,
-    "receLiB901S5DgVAw": 14,
-    "recf1GQlWDOskIBI2": 14,
-    "recfci3wzfNMSi6d0": 14,
-    "recgiT3lXfMpoKFV3": 14,
-    "rechB2I8dkhhj3E24": 14,
-    "rechC5kidr5eNaNvZ": 14,
-    "rechiHNo5IvedXIJ3": 14,
-    "recipGKjqR8Xd2gQE": 14,
-    "recjmsQan5UGsSAzr": 14,
-    "reclUFRtLOjnzn0lS": 2,
-    "reclcCY8uH1NBiHAK": 10,
-    "recnKRW3LUzr91mni": 14,
-    "recnLmzWmGIyyaA02": 14,
-    "recpV0ReurRBwEUH0": 2,
-    "recqR1uYEzPoIfesI": 14,
-    "recqkE4I2M8uiwYQh": 14,
-    "recqkutVlKiLEad52": 14,
-    "recsSDWWnCJZRiKsQ": 14,
-    "recsXu5x1ZAKOJxlt": 6,
-    "rectMPPyvcV0mL7U3": 14,
-    "rectMbhXlVjPbw3Z2": 14,
-    "recu5SkgvyNGzWhvO": 2,
-    "recuKrAHBv1rFgOYk": 2,
-    "recuYBIUgkZkA2nNZ": 14,
-    "recut7857w8dY0xpq": 2,
-    "recvFSCQYVNK8xedu": 14,
-    "recvpRLLuFM5cA04U": 14,
-    "recvue036WTWVM3ow": 14,
-    "recy6nfUFmvk5fpxv": 14,
-    "reczR8eINO0UucFj9": 14
+    "rec1wLAwEYuAwvTMP": 15,
+    "rec3lKdp4CQAt1zyn": 15,
+    "rec4kkIFqPuiLxMqH": 15,
+    "rec66OTG00r16vw1Q": 15,
+    "rec6i4EuVR4CGiJc5": 15,
+    "rec6r95LhXVBNECgX": 15,
+    "rec7AFSPg92pQORzr": 15,
+    "rec7yPHJcyAY14q3h": 15,
+    "rec8XxcRXTgzmlBMq": 15,
+    "rec9PRLh2zity50OO": 15,
+    "rec9ucVvUJwkji2zB": 15,
+    "rec9vaHAbQz9BRYbr": 15,
+    "recAIaas5zRNaYKUi": 15,
+    "recAnOQlfTJpcfzTu": 15,
+    "recBc1Z0L2ywC7jgp": 15,
+    "recBdCx8YnegelDlc": 15,
+    "recCZuGfQWSsDpQL1": 15,
+    "recCqCZA5zj4kv8ir": 15,
+    "recCwmYOng8wCFnuF": 1,
+    "recDHS40JhdlnwqOf": 15,
+    "recDz2IIratknSPaj": 15,
+    "recECOvudpFMfR415": 15,
+    "recEIvXkPK9Cov4Ax": 15,
+    "recF9pTkZDmehc6Yr": 15,
+    "recFVIB2q9vUclNWC": 15,
+    "recGJtc0zmgwEXZNI": 15,
+    "recGXFdOAG9RELiKe": 15,
+    "recGZOliFqj6Uss07": 15,
+    "recGweSGrPEAf8vFC": 15,
+    "recHA03atJGVePjaE": 15,
+    "recHVqcZHzhfGOaap": 15,
+    "recIVb2sFvTo3JfPR": 15,
+    "recIcsTemfu1gNMaB": 15,
+    "recInBCiQ0POh6FdW": 15,
+    "recJ1seJQmgG4hY9M": 15,
+    "recJTTWqDd6LnkIe4": 15,
+    "recKUu9donZgVRnqN": 15,
+    "recKVx43EGNVABXy4": 15,
+    "recMa87nWr9jYwKj7": 15,
+    "recN6s2wIdUvLXMSv": 15,
+    "recPSBPgEUXXrVL8U": 15,
+    "recR5w4hhCCKEUSRd": 15,
+    "recTYy244yE1DbMpw": 7,
+    "recUp9fJw7f22aLK5": 15,
+    "recVu9J7tGHQLKmSk": 15,
+    "recW8ZZ185VM8xrBh": 15,
+    "recWIFelhddwqdSb6": 15,
+    "recX5mHkUigSPdtLd": 15,
+    "recX9T3ecSr6ICViI": 15,
+    "recZISHsjRKLfRqTJ": 15,
+    "recZyqKf5I03Nert9": 15,
+    "recaoXlgEbPVhC0bk": 15,
+    "recb7MltD4m6eHNHi": 15,
+    "recc3yy5i7aRZMG0W": 15,
+    "reccyb9Awsn1mMHaI": 15,
+    "recdYDywZG1NaG49O": 15,
+    "rece5RPC4FhoNnN3i": 15,
+    "receLiB901S5DgVAw": 15,
+    "recf1GQlWDOskIBI2": 15,
+    "recfci3wzfNMSi6d0": 15,
+    "recgiT3lXfMpoKFV3": 15,
+    "rechB2I8dkhhj3E24": 15,
+    "rechC5kidr5eNaNvZ": 15,
+    "rechiHNo5IvedXIJ3": 15,
+    "recipGKjqR8Xd2gQE": 15,
+    "recjmsQan5UGsSAzr": 15,
+    "reclcCY8uH1NBiHAK": 11,
+    "recnKRW3LUzr91mni": 15,
+    "recnLmzWmGIyyaA02": 15,
+    "recqR1uYEzPoIfesI": 15,
+    "recqkE4I2M8uiwYQh": 15,
+    "recqkutVlKiLEad52": 15,
+    "recsSDWWnCJZRiKsQ": 15,
+    "recsXu5x1ZAKOJxlt": 7,
+    "rectMPPyvcV0mL7U3": 15,
+    "rectMbhXlVjPbw3Z2": 15,
+    "recuYBIUgkZkA2nNZ": 15,
+    "recvFSCQYVNK8xedu": 15,
+    "recvpRLLuFM5cA04U": 15,
+    "recvue036WTWVM3ow": 15,
+    "recy6nfUFmvk5fpxv": 15,
+    "reczR8eINO0UucFj9": 15
   },
   "podejrzane": {
     "rec0TApe9Ge0ERHqi": 2,
@@ -1667,5 +1741,5 @@
       "proby": 1
     }
   },
-  "ostatni_mail": "2026-12-03"
+  "ostatni_mail": "2026-12-04"
 }
