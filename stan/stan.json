@@ -523,8 +523,8 @@
       "typ": "cena",
       "id": "recO0NTyFTaWdKUnL",
       "produkt": "Sofa Nanea - Rozkładana/ze schowkiem, wodoodporna, kremowa, trzyosobowa",
-      "cena": 4656.0,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 5139.0,
+      "od": "2026-12-05T15:13+01:00"
     },
     "recOQ5hzsMNB8EaZK:wycofany": {
       "typ": "niedostepny",
@@ -642,8 +642,8 @@
       "typ": "cena",
       "id": "recURXFiRMMWRjtFL",
       "produkt": "Stolik Yuba Metalowy, w kolorze terakoty",
-      "cena": 648.0,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 692.0,
+      "od": "2026-12-05T15:13+01:00"
     },
     "recURXFiRMMWRjtFL:malo": {
       "typ": "malo",
@@ -714,13 +714,6 @@
       "produkt": "Matisse - Profil the Femme Plakat",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
-    },
-    "recY4EARCE6CaYme8:cena": {
-      "typ": "cena",
-      "id": "recY4EARCE6CaYme8",
-      "produkt": "Roleta rzymska Capri",
-      "cena": 225.46,
-      "od": "2026-12-03T05:50+01:00"
     },
     "recYnBppRzmxxgnwr:cena": {
       "typ": "cena",
@@ -866,8 +859,8 @@
       "typ": "cena",
       "id": "recf8ZCGKSbiTVc6V",
       "produkt": "Biurko Pensacola",
-      "cena": 959.0,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 1022.0,
+      "od": "2026-12-05T15:13+01:00"
     },
     "recf8ZCGKSbiTVc6V:malo": {
       "typ": "malo",
@@ -936,8 +929,8 @@
       "typ": "cena",
       "id": "recid0jyn34fYIg4x",
       "produkt": "Stolik VentanaZe szklanym blatem, czarny",
-      "cena": 347.25,
-      "od": "2026-11-27T15:54+01:00"
+      "cena": 376.19,
+      "od": "2026-12-05T15:13+01:00"
     },
     "recipGKjqR8Xd2gQE:blad": {
       "typ": "blad",
@@ -1118,8 +1111,8 @@
       "typ": "cena",
       "id": "recqLy6A5tZ3Uux4c",
       "produkt": "Krzesło Badalona",
-      "cena": 363.47,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 393.6,
+      "od": "2026-12-05T15:13+01:00"
     },
     "recqLy6A5tZ3Uux4c:malo": {
       "typ": "malo",
@@ -1275,12 +1268,12 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recvtNt5mTP6iQyVe:cena": {
-      "typ": "cena",
+    "recvtNt5mTP6iQyVe:wycofany": {
+      "typ": "niedostepny",
       "id": "recvtNt5mTP6iQyVe",
       "produkt": "Liva - białe/ Krzesło tapicerowane w tkaninie boucle w kolorze białym",
-      "cena": 229.0,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": null,
+      "od": "2026-12-05T15:13+01:00"
     },
     "recvue036WTWVM3ow:blad": {
       "typ": "blad",
@@ -1300,8 +1293,8 @@
       "typ": "cena",
       "id": "recxCD9w0wtT7e8hf",
       "produkt": "Stolik Sunny",
-      "cena": 766.0,
-      "od": "2026-11-20T15:18+01:00"
+      "cena": 859.0,
+      "od": "2026-12-05T15:13+01:00"
     },
     "recxzwovQSmIjuZWZ:cena": {
       "typ": "cena",
@@ -1354,88 +1347,88 @@
     }
   },
   "bledy": {
-    "rec1wLAwEYuAwvTMP": 15,
-    "rec3lKdp4CQAt1zyn": 15,
-    "rec4kkIFqPuiLxMqH": 15,
-    "rec66OTG00r16vw1Q": 15,
-    "rec6i4EuVR4CGiJc5": 15,
-    "rec6r95LhXVBNECgX": 15,
-    "rec7AFSPg92pQORzr": 15,
-    "rec7yPHJcyAY14q3h": 15,
-    "rec8XxcRXTgzmlBMq": 15,
-    "rec9PRLh2zity50OO": 15,
-    "rec9ucVvUJwkji2zB": 15,
-    "rec9vaHAbQz9BRYbr": 15,
-    "recAIaas5zRNaYKUi": 15,
-    "recAnOQlfTJpcfzTu": 15,
-    "recBc1Z0L2ywC7jgp": 15,
-    "recBdCx8YnegelDlc": 15,
-    "recCZuGfQWSsDpQL1": 15,
-    "recCqCZA5zj4kv8ir": 15,
-    "recCwmYOng8wCFnuF": 1,
-    "recDHS40JhdlnwqOf": 15,
-    "recDz2IIratknSPaj": 15,
-    "recECOvudpFMfR415": 15,
-    "recEIvXkPK9Cov4Ax": 15,
-    "recF9pTkZDmehc6Yr": 15,
-    "recFVIB2q9vUclNWC": 15,
-    "recGJtc0zmgwEXZNI": 15,
-    "recGXFdOAG9RELiKe": 15,
-    "recGZOliFqj6Uss07": 15,
-    "recGweSGrPEAf8vFC": 15,
-    "recHA03atJGVePjaE": 15,
-    "recHVqcZHzhfGOaap": 15,
-    "recIVb2sFvTo3JfPR": 15,
-    "recIcsTemfu1gNMaB": 15,
-    "recInBCiQ0POh6FdW": 15,
-    "recJ1seJQmgG4hY9M": 15,
-    "recJTTWqDd6LnkIe4": 15,
-    "recKUu9donZgVRnqN": 15,
-    "recKVx43EGNVABXy4": 15,
-    "recMa87nWr9jYwKj7": 15,
-    "recN6s2wIdUvLXMSv": 15,
-    "recPSBPgEUXXrVL8U": 15,
-    "recR5w4hhCCKEUSRd": 15,
-    "recTYy244yE1DbMpw": 7,
-    "recUp9fJw7f22aLK5": 15,
-    "recVu9J7tGHQLKmSk": 15,
-    "recW8ZZ185VM8xrBh": 15,
-    "recWIFelhddwqdSb6": 15,
-    "recX5mHkUigSPdtLd": 15,
-    "recX9T3ecSr6ICViI": 15,
-    "recZISHsjRKLfRqTJ": 15,
-    "recZyqKf5I03Nert9": 15,
-    "recaoXlgEbPVhC0bk": 15,
-    "recb7MltD4m6eHNHi": 15,
-    "recc3yy5i7aRZMG0W": 15,
-    "reccyb9Awsn1mMHaI": 15,
-    "recdYDywZG1NaG49O": 15,
-    "rece5RPC4FhoNnN3i": 15,
-    "receLiB901S5DgVAw": 15,
-    "recf1GQlWDOskIBI2": 15,
-    "recfci3wzfNMSi6d0": 15,
-    "recgiT3lXfMpoKFV3": 15,
-    "rechB2I8dkhhj3E24": 15,
-    "rechC5kidr5eNaNvZ": 15,
-    "rechiHNo5IvedXIJ3": 15,
-    "recipGKjqR8Xd2gQE": 15,
-    "recjmsQan5UGsSAzr": 15,
-    "reclcCY8uH1NBiHAK": 11,
-    "recnKRW3LUzr91mni": 15,
-    "recnLmzWmGIyyaA02": 15,
-    "recqR1uYEzPoIfesI": 15,
-    "recqkE4I2M8uiwYQh": 15,
-    "recqkutVlKiLEad52": 15,
-    "recsSDWWnCJZRiKsQ": 15,
-    "recsXu5x1ZAKOJxlt": 7,
-    "rectMPPyvcV0mL7U3": 15,
-    "rectMbhXlVjPbw3Z2": 15,
-    "recuYBIUgkZkA2nNZ": 15,
-    "recvFSCQYVNK8xedu": 15,
-    "recvpRLLuFM5cA04U": 15,
-    "recvue036WTWVM3ow": 15,
-    "recy6nfUFmvk5fpxv": 15,
-    "reczR8eINO0UucFj9": 15
+    "rec1wLAwEYuAwvTMP": 16,
+    "rec3lKdp4CQAt1zyn": 16,
+    "rec4kkIFqPuiLxMqH": 16,
+    "rec66OTG00r16vw1Q": 16,
+    "rec6i4EuVR4CGiJc5": 16,
+    "rec6r95LhXVBNECgX": 16,
+    "rec7AFSPg92pQORzr": 16,
+    "rec7yPHJcyAY14q3h": 16,
+    "rec8XxcRXTgzmlBMq": 16,
+    "rec9PRLh2zity50OO": 16,
+    "rec9ucVvUJwkji2zB": 16,
+    "rec9vaHAbQz9BRYbr": 16,
+    "recAIaas5zRNaYKUi": 16,
+    "recAnOQlfTJpcfzTu": 16,
+    "recBc1Z0L2ywC7jgp": 16,
+    "recBdCx8YnegelDlc": 16,
+    "recCZuGfQWSsDpQL1": 16,
+    "recCqCZA5zj4kv8ir": 16,
+    "recCwmYOng8wCFnuF": 2,
+    "recDHS40JhdlnwqOf": 16,
+    "recDz2IIratknSPaj": 16,
+    "recECOvudpFMfR415": 16,
+    "recEIvXkPK9Cov4Ax": 16,
+    "recF9pTkZDmehc6Yr": 16,
+    "recFVIB2q9vUclNWC": 16,
+    "recGJtc0zmgwEXZNI": 16,
+    "recGXFdOAG9RELiKe": 16,
+    "recGZOliFqj6Uss07": 16,
+    "recGweSGrPEAf8vFC": 16,
+    "recHA03atJGVePjaE": 16,
+    "recHVqcZHzhfGOaap": 16,
+    "recIVb2sFvTo3JfPR": 16,
+    "recIcsTemfu1gNMaB": 16,
+    "recInBCiQ0POh6FdW": 16,
+    "recJ1seJQmgG4hY9M": 16,
+    "recJTTWqDd6LnkIe4": 16,
+    "recKUu9donZgVRnqN": 16,
+    "recKVx43EGNVABXy4": 16,
+    "recMa87nWr9jYwKj7": 16,
+    "recN6s2wIdUvLXMSv": 16,
+    "recPSBPgEUXXrVL8U": 16,
+    "recR5w4hhCCKEUSRd": 16,
+    "recTYy244yE1DbMpw": 8,
+    "recUp9fJw7f22aLK5": 16,
+    "recVu9J7tGHQLKmSk": 16,
+    "recW8ZZ185VM8xrBh": 16,
+    "recWIFelhddwqdSb6": 16,
+    "recX5mHkUigSPdtLd": 16,
+    "recX9T3ecSr6ICViI": 16,
+    "recZISHsjRKLfRqTJ": 16,
+    "recZyqKf5I03Nert9": 16,
+    "recaoXlgEbPVhC0bk": 16,
+    "recb7MltD4m6eHNHi": 16,
+    "recc3yy5i7aRZMG0W": 16,
+    "reccyb9Awsn1mMHaI": 16,
+    "recdYDywZG1NaG49O": 16,
+    "rece5RPC4FhoNnN3i": 16,
+    "receLiB901S5DgVAw": 16,
+    "recf1GQlWDOskIBI2": 16,
+    "recfci3wzfNMSi6d0": 16,
+    "recgiT3lXfMpoKFV3": 16,
+    "rechB2I8dkhhj3E24": 16,
+    "rechC5kidr5eNaNvZ": 16,
+    "rechiHNo5IvedXIJ3": 16,
+    "recipGKjqR8Xd2gQE": 16,
+    "recjmsQan5UGsSAzr": 16,
+    "reclcCY8uH1NBiHAK": 12,
+    "recnKRW3LUzr91mni": 16,
+    "recnLmzWmGIyyaA02": 16,
+    "recqR1uYEzPoIfesI": 16,
+    "recqkE4I2M8uiwYQh": 16,
+    "recqkutVlKiLEad52": 16,
+    "recsSDWWnCJZRiKsQ": 16,
+    "recsXu5x1ZAKOJxlt": 8,
+    "rectMPPyvcV0mL7U3": 16,
+    "rectMbhXlVjPbw3Z2": 16,
+    "recuYBIUgkZkA2nNZ": 16,
+    "recvFSCQYVNK8xedu": 16,
+    "recvpRLLuFM5cA04U": 16,
+    "recvue036WTWVM3ow": 16,
+    "recy6nfUFmvk5fpxv": 16,
+    "reczR8eINO0UucFj9": 16
   },
   "podejrzane": {
     "rec0TApe9Ge0ERHqi": 2,
@@ -1452,6 +1445,7 @@
     "recnRknvb41TxNzO5": 2,
     "recrxY8il3bTrLaNs": 2,
     "rectTKXFrNngHmivm": 2,
+    "recvtNt5mTP6iQyVe": 1,
     "recwzfGi97ns3x511": 2
   },
   "zamienniki": {
@@ -1720,6 +1714,37 @@
       "data": "2026-11-23T16:58+01:00",
       "proby": 1
     },
+    "recvtNt5mTP6iQyVe": {
+      "propozycje": [
+        {
+          "nazwa": "Toro - białe (krzesło tapicerowane boucle)",
+          "sklep": "Miamo",
+          "url": "https://miamo.pl/products/toro-biale",
+          "cena": 242.0,
+          "cena_ze_strony": true,
+          "wymiary": "54 x 52 x 81 cm (szer. x gł. x wys.), wys. siedziska 47 cm",
+          "uzasadnienie": "Ma białe boucle, zaokrąglone oparcie i czarną metalową podstawę, a wymiary i cena są niemal takie jak w Livie, więc w tym samym nowoczesnym, jasnym wnętrzu sprawdzi się jako bezpośredni zamiennik.",
+          "zdjecie": "",
+          "weryfikacja": "sprawdzony"
+        },
+        {
+          "nazwa": "Arco - białe (krzesło tapicerowane boucle)",
+          "sklep": "Miamo",
+          "url": "https://miamo.pl/products/arco-biale",
+          "cena": 260.0,
+          "cena_ze_strony": true,
+          "wymiary": "55 x 59 x 82 cm (szer. x gł. x wys.), wys. siedziska 46 cm",
+          "uzasadnienie": "Białe boucle z otulającym oparciem i podłokietnikami daje miękką bryłę podobną do Livy przy prawie identycznej cenie i wymiarach, ale stelaż ma jasny kolor kaszmirowy zamiast czarnego, więc we wnętrzu wypadnie nieco jaśniej i łagodniej.",
+          "zdjecie": "",
+          "weryfikacja": "sprawdzony"
+        }
+      ],
+      "uwagi": "Oryginał to krzesło do jadalni z białym/kremowym boucle i otulającym, zaokrąglonym oparciem w kształcie muszli, na czterech cienkich czarnych metalowych nogach. Styl nowoczesny i minimalistyczny. Na stronie miamo.pl Liva - białe jest oznaczona jako „Wyprzedane”. Strona podaje wymiary 56 x 57 x 78 cm, więc szerokość różni się od tej na liście (47 cm). Obie propozycje otworzyłem na stronach produktów. W obu przycisk „Dodaj do koszyka” jest aktywny, a wysyłka trwa 1–2 dni robocze. Na obu stronach jest jednak też formularz „Powiadom mnie”, więc stan magazynu warto sprawdzić przed zamówieniem. Obie sprzedawane są w zestawach po 2 sztuki, a podane ceny dotyczą jednej sztuki. Toro najbardziej przypomina oryginał wyglądem, bo ma czarne nogi. Arco ma stelaż w kolorze kaszmirowym. Wersja Liva - szare jest dostępna za 206 zł, ale ma inny kolor tapicerki, więc jej nie proponuję. W pozostałych sklepach (beliani, selsey, sklum) wyszukiwanie nie dało żadnego potwierdzonego modelu z białym boucle, otulającym oparciem i czarnymi nogami w podobnej cenie. Boucle w Sklum kosztuje ponad 400 zł i ma inną konstrukcję.",
+      "odrzucone": [],
+      "blad": false,
+      "data": "2026-12-05T15:13+01:00",
+      "proby": 1
+    },
     "recwzfGi97ns3x511": {
       "propozycje": [
         {
@@ -1741,5 +1766,5 @@
       "proby": 1
     }
   },
-  "ostatni_mail": "2026-12-04"
+  "ostatni_mail": "2026-12-05"
 }
