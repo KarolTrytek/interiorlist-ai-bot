@@ -50,13 +50,6 @@
       "cena": 640.0,
       "od": "2026-11-18T23:35+01:00"
     },
-    "rec3ayqHxZpgnTqdJ:cena": {
-      "typ": "cena",
-      "id": "rec3ayqHxZpgnTqdJ",
-      "produkt": "Zasłona AUSTRA 1x140x300 aksamit beżowy",
-      "cena": 50.0,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "rec3lKdp4CQAt1zyn:blad": {
       "typ": "blad",
       "id": "rec3lKdp4CQAt1zyn",
@@ -162,13 +155,6 @@
       "cena": 424.95,
       "od": "2026-11-24T16:47+01:00"
     },
-    "rec92X4CEqRs9hvqx:cena": {
-      "typ": "cena",
-      "id": "rec92X4CEqRs9hvqx",
-      "produkt": "Stolik nocny HOKKSUND 1 szuflada ciemny dąb",
-      "cena": null,
-      "od": "2026-11-18T23:35+01:00"
-    },
     "rec99o4CoE8iLryR6:cena": {
       "typ": "cena",
       "id": "rec99o4CoE8iLryR6",
@@ -239,19 +225,12 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recByH29BJ8dpVVRW:cena": {
-      "typ": "cena",
-      "id": "recByH29BJ8dpVVRW",
-      "produkt": "Lampa stołowa Shiva",
-      "cena": 258.87,
-      "od": "2026-12-04T07:01+01:00"
-    },
-    "recByH29BJ8dpVVRW:malo": {
-      "typ": "malo",
+    "recByH29BJ8dpVVRW:wycofany": {
+      "typ": "niedostepny",
       "id": "recByH29BJ8dpVVRW",
       "produkt": "Lampa stołowa Shiva",
       "cena": null,
-      "od": "2026-11-18T23:35+01:00"
+      "od": "2026-12-07T17:49+01:00"
     },
     "recCZuGfQWSsDpQL1:blad": {
       "typ": "blad",
@@ -561,12 +540,12 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recPWhLx3bO1s7n6P:cena": {
-      "typ": "cena",
+    "recPWhLx3bO1s7n6P:wycofany": {
+      "typ": "niedostepny",
       "id": "recPWhLx3bO1s7n6P",
       "produkt": "Vena Szafka nocna z szufladami, bordowa/brązowa, zaokrąglona, glossy",
-      "cena": 559.0,
-      "od": "2026-12-04T07:01+01:00"
+      "cena": null,
+      "od": "2026-12-07T17:49+01:00"
     },
     "recQkSdcHOewZ3Nvk:wycofany": {
       "typ": "niedostepny",
@@ -630,13 +609,6 @@
       "produkt": "Stół rozkładany Oqui (Oakland) okrągły 120(200)x120cm",
       "cena": 2659.8,
       "od": "2026-11-20T15:18+01:00"
-    },
-    "recTYy244yE1DbMpw:blad": {
-      "typ": "blad",
-      "id": "recTYy244yE1DbMpw",
-      "produkt": "Prostokątne lustro wiszące do toaletki Flana 702 Beżowe",
-      "cena": null,
-      "od": "2026-11-29T15:17+01:00"
     },
     "recUGcC2LPJrBuhKc:cena": {
       "typ": "cena",
@@ -726,8 +698,8 @@
       "typ": "cena",
       "id": "recY4EARCE6CaYme8",
       "produkt": "Roleta rzymska Capri",
-      "cena": 225.46,
-      "od": "2026-12-06T15:25+01:00"
+      "cena": 238.45,
+      "od": "2026-12-07T17:49+01:00"
     },
     "recYnBppRzmxxgnwr:cena": {
       "typ": "cena",
@@ -903,6 +875,13 @@
       "produkt": "Hærdaceous Peony By Kazumasa Ogawa Plakat",
       "cena": 159.2,
       "od": "2026-11-18T23:35+01:00"
+    },
+    "recgUFoelhJM4DXTE:wycofany": {
+      "typ": "niedostepny",
+      "id": "recgUFoelhJM4DXTE",
+      "produkt": "Listwa ścienna MD011",
+      "cena": null,
+      "od": "2026-12-07T17:49+01:00"
     },
     "recgcdT2diL8xw3IO:wycofany": {
       "typ": "zniknal",
@@ -1099,13 +1078,6 @@
       "produkt": "Vena Szafka nocna z szufladami, zielona/szara, zaokrąglona, glossy",
       "cena": 539.0,
       "od": "2026-12-04T07:01+01:00"
-    },
-    "recogKO3vB4Gg5GO0:cena": {
-      "typ": "cena",
-      "id": "recogKO3vB4Gg5GO0",
-      "produkt": "Zasłona AUSTRA 1x140x300 aksamit taupe",
-      "cena": 50.0,
-      "od": "2026-11-18T23:35+01:00"
     },
     "recpV0ReurRBwEUH0:cena": {
       "typ": "cena",
@@ -1331,13 +1303,6 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recyAb29BoW4uROwf:cena": {
-      "typ": "cena",
-      "id": "recyAb29BoW4uROwf",
-      "produkt": "Puf z aksamitu Alto",
-      "cena": 319.0,
-      "od": "2026-12-04T07:01+01:00"
-    },
     "recyM6ifiWL7g0cZA:cena": {
       "typ": "cena",
       "id": "recyM6ifiWL7g0cZA",
@@ -1368,93 +1333,102 @@
     }
   },
   "bledy": {
-    "rec1wLAwEYuAwvTMP": 17,
-    "rec3lKdp4CQAt1zyn": 17,
-    "rec4kkIFqPuiLxMqH": 17,
-    "rec66OTG00r16vw1Q": 17,
-    "rec6i4EuVR4CGiJc5": 17,
-    "rec6r95LhXVBNECgX": 17,
-    "rec7AFSPg92pQORzr": 17,
-    "rec7yPHJcyAY14q3h": 17,
-    "rec8XxcRXTgzmlBMq": 17,
-    "rec9PRLh2zity50OO": 17,
-    "rec9ucVvUJwkji2zB": 17,
-    "rec9vaHAbQz9BRYbr": 17,
-    "recAIaas5zRNaYKUi": 17,
-    "recAnOQlfTJpcfzTu": 17,
-    "recBc1Z0L2ywC7jgp": 17,
-    "recBdCx8YnegelDlc": 17,
-    "recCZuGfQWSsDpQL1": 17,
-    "recCqCZA5zj4kv8ir": 17,
-    "recCwmYOng8wCFnuF": 3,
-    "recDHS40JhdlnwqOf": 17,
-    "recDz2IIratknSPaj": 17,
-    "recECOvudpFMfR415": 17,
-    "recEIvXkPK9Cov4Ax": 17,
-    "recF9pTkZDmehc6Yr": 17,
-    "recFVIB2q9vUclNWC": 17,
-    "recGJtc0zmgwEXZNI": 17,
-    "recGXFdOAG9RELiKe": 17,
-    "recGZOliFqj6Uss07": 17,
-    "recGweSGrPEAf8vFC": 17,
-    "recHA03atJGVePjaE": 17,
-    "recHVqcZHzhfGOaap": 17,
-    "recIVb2sFvTo3JfPR": 17,
-    "recIcsTemfu1gNMaB": 17,
-    "recInBCiQ0POh6FdW": 17,
-    "recJ1seJQmgG4hY9M": 17,
-    "recJTTWqDd6LnkIe4": 17,
-    "recKUu9donZgVRnqN": 17,
-    "recKVx43EGNVABXy4": 17,
-    "recMa87nWr9jYwKj7": 17,
-    "recN6s2wIdUvLXMSv": 17,
-    "recPSBPgEUXXrVL8U": 17,
-    "recR5w4hhCCKEUSRd": 17,
-    "recTYy244yE1DbMpw": 9,
-    "recUp9fJw7f22aLK5": 17,
-    "recVu9J7tGHQLKmSk": 17,
-    "recW8ZZ185VM8xrBh": 17,
-    "recWIFelhddwqdSb6": 17,
-    "recX5mHkUigSPdtLd": 17,
-    "recX9T3ecSr6ICViI": 17,
-    "recZISHsjRKLfRqTJ": 17,
-    "recZyqKf5I03Nert9": 17,
-    "recaoXlgEbPVhC0bk": 17,
-    "recb7MltD4m6eHNHi": 17,
-    "recc3yy5i7aRZMG0W": 17,
-    "reccyb9Awsn1mMHaI": 17,
-    "recdYDywZG1NaG49O": 17,
-    "rece5RPC4FhoNnN3i": 17,
-    "receLiB901S5DgVAw": 17,
-    "recf1GQlWDOskIBI2": 17,
-    "recfci3wzfNMSi6d0": 17,
-    "recgiT3lXfMpoKFV3": 17,
-    "rechB2I8dkhhj3E24": 17,
-    "rechC5kidr5eNaNvZ": 17,
-    "rechiHNo5IvedXIJ3": 17,
-    "recipGKjqR8Xd2gQE": 17,
-    "recjmsQan5UGsSAzr": 17,
-    "reclcCY8uH1NBiHAK": 13,
-    "recnKRW3LUzr91mni": 17,
-    "recnLmzWmGIyyaA02": 17,
-    "recqR1uYEzPoIfesI": 17,
-    "recqkE4I2M8uiwYQh": 17,
-    "recqkutVlKiLEad52": 17,
-    "recsSDWWnCJZRiKsQ": 17,
-    "recsXu5x1ZAKOJxlt": 9,
-    "rectMPPyvcV0mL7U3": 17,
-    "rectMbhXlVjPbw3Z2": 17,
-    "recuYBIUgkZkA2nNZ": 17,
-    "recvFSCQYVNK8xedu": 17,
-    "recvpRLLuFM5cA04U": 17,
-    "recvue036WTWVM3ow": 17,
-    "recy6nfUFmvk5fpxv": 17,
-    "reczR8eINO0UucFj9": 17
+    "rec1wLAwEYuAwvTMP": 18,
+    "rec3lKdp4CQAt1zyn": 18,
+    "rec4kkIFqPuiLxMqH": 18,
+    "rec66OTG00r16vw1Q": 18,
+    "rec6i4EuVR4CGiJc5": 18,
+    "rec6r95LhXVBNECgX": 18,
+    "rec7AFSPg92pQORzr": 18,
+    "rec7yPHJcyAY14q3h": 18,
+    "rec8XxcRXTgzmlBMq": 18,
+    "rec9PRLh2zity50OO": 18,
+    "rec9ucVvUJwkji2zB": 18,
+    "rec9vaHAbQz9BRYbr": 18,
+    "recAIaas5zRNaYKUi": 18,
+    "recAnOQlfTJpcfzTu": 18,
+    "recBc1Z0L2ywC7jgp": 18,
+    "recBdCx8YnegelDlc": 18,
+    "recCZuGfQWSsDpQL1": 18,
+    "recCqCZA5zj4kv8ir": 18,
+    "recCwmYOng8wCFnuF": 4,
+    "recDHS40JhdlnwqOf": 18,
+    "recDz2IIratknSPaj": 18,
+    "recECOvudpFMfR415": 18,
+    "recEIvXkPK9Cov4Ax": 18,
+    "recETRYIAvD5UwMQX": 1,
+    "recF9pTkZDmehc6Yr": 18,
+    "recFVIB2q9vUclNWC": 18,
+    "recGJtc0zmgwEXZNI": 18,
+    "recGXFdOAG9RELiKe": 18,
+    "recGZOliFqj6Uss07": 18,
+    "recGweSGrPEAf8vFC": 18,
+    "recHA03atJGVePjaE": 18,
+    "recHVqcZHzhfGOaap": 18,
+    "recHvBmpZaSEPol8r": 1,
+    "recIVb2sFvTo3JfPR": 18,
+    "recIcsTemfu1gNMaB": 18,
+    "recInBCiQ0POh6FdW": 18,
+    "recJ1seJQmgG4hY9M": 18,
+    "recJTTWqDd6LnkIe4": 18,
+    "recKUu9donZgVRnqN": 18,
+    "recKVx43EGNVABXy4": 18,
+    "recMa87nWr9jYwKj7": 18,
+    "recN6s2wIdUvLXMSv": 18,
+    "recPSBPgEUXXrVL8U": 18,
+    "recR5w4hhCCKEUSRd": 18,
+    "recTVJZBKiKtRN0UV": 1,
+    "recUp9fJw7f22aLK5": 18,
+    "recVu9J7tGHQLKmSk": 18,
+    "recW8ZZ185VM8xrBh": 18,
+    "recWIFelhddwqdSb6": 18,
+    "recX5mHkUigSPdtLd": 18,
+    "recX9T3ecSr6ICViI": 18,
+    "recZISHsjRKLfRqTJ": 18,
+    "recZyqKf5I03Nert9": 18,
+    "recaoXlgEbPVhC0bk": 18,
+    "recb7MltD4m6eHNHi": 18,
+    "recc3yy5i7aRZMG0W": 18,
+    "reccyb9Awsn1mMHaI": 18,
+    "recdYDywZG1NaG49O": 18,
+    "rece5RPC4FhoNnN3i": 18,
+    "receLiB901S5DgVAw": 18,
+    "recf1GQlWDOskIBI2": 18,
+    "recfci3wzfNMSi6d0": 18,
+    "recgiT3lXfMpoKFV3": 18,
+    "rechB2I8dkhhj3E24": 18,
+    "rechC5kidr5eNaNvZ": 18,
+    "rechiHNo5IvedXIJ3": 18,
+    "recipGKjqR8Xd2gQE": 18,
+    "recjmsQan5UGsSAzr": 18,
+    "reclUFRtLOjnzn0lS": 1,
+    "reclcCY8uH1NBiHAK": 14,
+    "reclni41cXf6eIUK2": 1,
+    "recnKRW3LUzr91mni": 18,
+    "recnLmzWmGIyyaA02": 18,
+    "recpV0ReurRBwEUH0": 1,
+    "recqR1uYEzPoIfesI": 18,
+    "recqkE4I2M8uiwYQh": 18,
+    "recqkutVlKiLEad52": 18,
+    "recsSDWWnCJZRiKsQ": 18,
+    "recsXu5x1ZAKOJxlt": 10,
+    "rectMPPyvcV0mL7U3": 18,
+    "rectMbhXlVjPbw3Z2": 18,
+    "recuKrAHBv1rFgOYk": 1,
+    "recuYBIUgkZkA2nNZ": 18,
+    "recut7857w8dY0xpq": 1,
+    "recvFSCQYVNK8xedu": 18,
+    "recvpRLLuFM5cA04U": 18,
+    "recvue036WTWVM3ow": 18,
+    "recy6nfUFmvk5fpxv": 18,
+    "reczR8eINO0UucFj9": 18
   },
   "podejrzane": {
     "rec0TApe9Ge0ERHqi": 2,
+    "recByH29BJ8dpVVRW": 1,
     "recDp3durcH9Lyrgy": 2,
     "recOQ5hzsMNB8EaZK": 2,
+    "recPWhLx3bO1s7n6P": 1,
     "recQkSdcHOewZ3Nvk": 2,
     "recS0j5t7IoKvD6yc": 2,
     "recZiAKvD2iaDWno8": 1,
@@ -1462,6 +1436,7 @@
     "recby5ORUUbtkMlUy": 1,
     "recc0owCmLjlIEO4d": 2,
     "rece9ckEXDsKHv8AX": 2,
+    "recgUFoelhJM4DXTE": 1,
     "recgcdT2diL8xw3IO": 2,
     "recnRknvb41TxNzO5": 2,
     "recrxY8il3bTrLaNs": 2,
@@ -1490,6 +1465,14 @@
       "data": "2026-11-20T15:07+01:00",
       "proby": 1
     },
+    "recByH29BJ8dpVVRW": {
+      "propozycje": [],
+      "uwagi": "Nie znalazłem zamiennika, który mogę potwierdzić z pewnością. Oryginał (Kave Home Shiva) to metalowa lampa stołowa: wąska granatowa podstawa w kształcie walca, mosiężny trzonek i płaski, kremowobiały klosz w kształcie stożka, Ø26 × 42 cm. Jest minimalistyczna, w stylu współczesnym, trochę japandi. Mam tylko zdjęcie produktu na białym tle, bez zdjęcia pokoju, więc nie mogłem sprawdzić, czy propozycje pasują do wnętrza.\n\nPrzeszukałem Westwing, Sklum, Beliani, IKEA, Allegro i Miamo. Shivy nie ma w żadnym z dozwolonych sklepów: wyniki prowadziły tylko do kavehome.com i Bonami. Rozważałem i otworzyłem tych kandydatów:\n\n1) **Sklum, „Lampa stołowa z lnu i żelaza Barak”** (https://www.sklum.com/pl/kup-lampy-stolowe/187336-lampa-stolowa-z-lnu-i-zelaza-barak.html). Kształtem jest najbliżej oryginału: stożkowy klosz na walcowej podstawie z żelaza. Strona pokazuje „W magazynie” i cenę 199,95 zł, ale nie wiadomo, czy ta cena dotyczy wersji 30 cm, czy 45 cm. Klosz jest lniany, nie metalowy. Strona nie podaje koloru podstawy ani klosza, a granatowej wersji nic nie potwierdza. Wersja 45 cm ma klosz Ø35 cm, czyli dużo szerszy niż w oryginale. Dlatego jej nie proponuję, choć warto obejrzeć zdjęcia na stronie.\n\n2) **Westwing, „Lampa stołowa Matilda”**, cała z metalu, H45 cm, klosz Ø29 cm, 219–269,90 zł, do koszyka. Wymiary i cena pasują, ale nie ma wersji granatowej. Z opisu nie da się też potwierdzić, że klosz ma kształt stożka: proporcje 29 × 14 cm wskazują raczej na kopułę.\n\n3) Odrzuciłem też:\n- Westwing Anya (granatowa, Ø27 × 42 cm): ma szklany klosz, a na westwing.pl nie znalazłem karty produktu.\n- Sklum Irune: podstawa w kształcie stożka i szeroki klosz.\n- Sklum Elviya: link przekierowuje do kategorii, więc produkt jest prawdopodobnie wycofany.\n- Beliani MOPAN: niebieska lampa z żelaza, ale nie znalazłem strony na beliani.pl i nie mogłem sprawdzić jej kształtu.\n\nNajprościej będzie, jeśli architekt przejrzy w Beliani filtr kształtu klosza „Stożkowy” (11 produktów) razem z kolorem „Niebieski”. Nie dało się odczytać, które konkretne produkty mieszczą się w tym filtrze.",
+      "odrzucone": [],
+      "blad": false,
+      "data": "2026-12-07T17:47+01:00",
+      "proby": 1
+    },
     "recDp3durcH9Lyrgy": {
       "propozycje": [],
       "uwagi": "Szukałem białego, metalowego kinkietu w stylu industrialnym, podobnego do Aldex Dron 997C. To lampa z długim (ok. 80 cm) ramieniem z regulacją przegubu, zawieszona na pionowym drążku o wysokości ok. 113 cm, z małym kloszem na żarówkę E27. Przeszukałem allegro.pl, beliani.pl, sklum.com/pl, westwing.pl, ikea.com/pl i miamo.pl. W żadnym z nich nie znalazłem pewnego zamiennika, którego stronę dałoby się otworzyć i sprawdzić.\n1) Allegro: wyszukiwarka pokazuje ten sam model (Aldex Dron 997C, biały) na liście wyników za ok. 499 zł, w 3 ofertach. Allegro blokuje jednak automatyczny dostęp (błąd 403 i przekroczony czas), więc nie mogłem otworzyć żadnej oferty ani potwierdzić jej dostępności i ceny. Warto, żeby architekt sam wpisał w Allegro „Aldex Dron 997C” — to byłby identyczny produkt.\n2) Beliani MISSISSIPPI L (biały, kinkiet z długim ramieniem, ok. 78 cm): strona produktu na beliani.pl przekierowuje do kategorii, co wskazuje, że model jest wycofany.\n3) IKEA: kinkiety z ramieniem (NYMÅNE, ÅRSTID, RANARP) są wielokrotnie mniejsze, a NYMÅNE z obrotowym ramieniem nie jest sprzedawany przez internet.\n4) Sklum: Lizz ma 69 cm szerokości, ale nie ma wersji białej i jest dużo mniejszy w pionie. Westwing: kinkiety regulowane w kolorze białym są wyprzedane albo kosztują 1149–2249 zł (Tolomeo, Multi-Lite) i wyglądają inaczej.\nInne sklepy, w których model Dron 997C jest nadal dostępny (np. kolory-swiatla.pl, polskielampy.pl, mamadecor.pl), nie są na liście dozwolonych, więc ich nie proponuję.",
@@ -1516,6 +1499,37 @@
       "odrzucone": [],
       "blad": false,
       "data": "2026-11-20T15:18+01:00",
+      "proby": 1
+    },
+    "recPWhLx3bO1s7n6P": {
+      "propozycje": [
+        {
+          "nazwa": "Szafka nocna z szufladami Vena, zielona/szara, zaokrąglona, glossy",
+          "sklep": "Lectus24",
+          "url": "https://lectus24.pl/produkty/szafka-nocna-z-szufladami-vena-zielonaszara-zaokraglona-glossy.html",
+          "cena": 539.0,
+          "cena_ze_strony": true,
+          "wymiary": "52 x 44 x 50,5 cm (szer. x gł. x wys.)",
+          "uzasadnienie": "To ten sam model Vena: ta sama zaokrąglona bryła z MDF na wysoki połysk, obniżony blat, dwie szuflady i identyczne wymiary, więc we wnętrzu zachowa ten sam charakter, ale ma inny kolor (zielono-szary zamiast bordowego).",
+          "zdjecie": "https://lectus24.pl/427714-large_default/szafka-nocna-z-szufladami-vena-zielonaszara-zaokraglona-glossy.jpg",
+          "weryfikacja": "sprawdzony"
+        },
+        {
+          "nazwa": "Szafka nocna z szufladami Vena, kremowy biały, zaokrąglona, glossy",
+          "sklep": "Lectus24",
+          "url": "https://lectus24.pl/produkty/szafka-nocna-z-szufladami-vena-kremowy-bialy-zaokraglona-glossy.html",
+          "cena": 559.0,
+          "cena_ze_strony": true,
+          "wymiary": "52 x 44 x 50,5 cm (szer. x gł. x wys.)",
+          "uzasadnienie": "Ten sam model Vena o identycznym kształcie, wymiarach i połysku; kremowa biel to neutralniejszy wariant, który pasuje do pokoju, jeśli bordo nie jest kluczowym akcentem kolorystycznym.",
+          "zdjecie": "https://lectus24.pl/427592-large_default/szafka-nocna-z-szufladami-vena-kremowy-bialy-zaokraglona-glossy.jpg",
+          "weryfikacja": "sprawdzony"
+        }
+      ],
+      "uwagi": "Nie znalazłem w dozwolonych sklepach bordowej szafki nocnej w połysku i zaokrąglonej formie, którą można teraz kupić. Oryginał Vena w kolorze bordowym/brązowym jest na lectus24.pl oznaczony jako wyprzedany. Jego bliźniaczy model Lagos w tym samym kolorze też jest wyprzedany (599 zł, 56,5 x 42,5 x 56,5 cm), więc warto obserwować, czy wróci do sprzedaży. Obie propozycje to ten sam model Vena w innych kolorach: kształt, wymiary i cena są zgodne z oryginałem, ale kolor nie. Architekt musi więc zdecydować, czy bordowy akcent jest w aranżacji niezbędny. W folderze było tylko zdjęcie produktu, bez zdjęcia pokoju, więc dopasowania do pokoju nie mogłem sprawdzić. Przeszukałem też westwing, selsey, miamo, sklum, allegro i meble-bogart, ale nie znalazłem tam pewnego bordowego odpowiednika w połysku.",
+      "odrzucone": [],
+      "blad": false,
+      "data": "2026-12-07T17:48+01:00",
       "proby": 1
     },
     "recQkSdcHOewZ3Nvk": {
@@ -1657,6 +1671,14 @@
       "data": "2026-11-22T14:25+01:00",
       "proby": 1
     },
+    "recgUFoelhJM4DXTE": {
+      "propozycje": [],
+      "uwagi": "Nie podaję żadnej propozycji, bo nie udało mi się otworzyć i sprawdzić strony żadnego pasującego produktu. Oryginał to prosta, płaska, prostokątna listwa ścienna (Mardom Decor MD011, materiał PolyForce, biała, gruntowana do malowania), 200 x 4 x 1 cm, na szarej ścianie w stylu minimalistycznym. Z dozwolonych sklepów takie listwy (sztukaterie) sprzedaje praktycznie tylko allegro.pl. Wyszukiwarka pokazała tam kilka ofert o podobnych wymiarach, np. „LISTWA ŚCIENNA OZDOBNA SZTUKATERIA TWARDA DEKORACYJNA 40mm x 200cm” (allegro.pl/oferta/...-15456794549). Allegro zwraca jednak błąd 403 i nie pozwala otworzyć ani ofert, ani wyników wyszukiwania. Dlatego nie mogłem potwierdzić ceny, grubości 10 mm, płaskiego profilu ani tego, czy produkt jest dostępny. W wynikach dla pozostałych sklepów (IKEA, JYSK, Westwing i innych meblowych) nie pojawił się żaden taki produkt. Wyszukiwarka zwracała tylko oferty ze sklepów spoza listy (Kaufland, Leroy Merlin, Castorama), więc ich nie proponuję. Architektowi warto ręcznie sprawdzić na Allegro hasła: „MD011 Mardom”, EAN 5901694455808 albo „listwa ścienna płaska 40x10 mm 200 cm”. Na Allegro mogą być też inne podobne listwy z PolyForce, np. MD010 lub MD012.",
+      "odrzucone": [],
+      "blad": false,
+      "data": "2026-12-07T17:49+01:00",
+      "proby": 1
+    },
     "recgcdT2diL8xw3IO": {
       "propozycje": [],
       "uwagi": "Nie podaję żadnej propozycji, bo nie udało mi się otworzyć i sprawdzić strony żadnego pasującego produktu. Oryginał to biały, matowy, metalowy kinkiet w nowoczesnym stylu skandynawsko-loftowym. Ma długie, lekko wygięte ramię na okrągłej podstawie, chromowany przegub i szeroki, płaski klosz w kształcie kopuły (ok. 27 cm średnicy, wysięg ok. 60 cm, żarówka E27). Zdjęcie jest na białym tle i nie pokazuje pokoju. Prawie na pewno jest to Aldex ESPACE White 1036C (ta sama cena 228 zł i te same wymiary).\n\nNajlepsze tropy, których nie sprawdziłem na stronie produktu, więc trzeba to zrobić ręcznie:\n1) eyeon.design: https://pl.eyeon.design/en/products/espace-white-wall-lamp. Według wyników wyszukiwania to ten sam model za 189 zł, 27 x 60 cm, dostępny. Narzędzie odmówiło otwarcia strony (brak uprawnień).\n2) allegro.pl: https://allegro.pl/oferta/kinkiet-aldex-bialy-e27-60-w-17379991999. Według wyników wyszukiwania 228 zł i 49 sztuk dostępnych. Jest też oferta https://allegro.pl/oferta/kinkiet-espace-white-1036c-aldex-12701693377, prawdopodobnie niedostępna. Allegro zwracało błąd 403, więc nie potwierdziłem ceny ani dostępności.\n\nStrony, które otworzyłem, nie pasują. Sklum Lizz (184,95–219,95 zł, 69 x 35 cm) ma stożkowy klosz i nie ma wersji białej. Beliani BALIEM biały jest niedostępny. Szukałem też na beliani.pl, westwing.pl, miamo.pl, brw.pl i agatameble.pl, ale nie znalazłem białego kinkietu z długim ramieniem i szerokim kloszem, którego stronę dałoby się potwierdzić.",
@@ -1787,5 +1809,5 @@
       "proby": 1
     }
   },
-  "ostatni_mail": "2026-12-06"
+  "ostatni_mail": "2026-12-07"
 }
