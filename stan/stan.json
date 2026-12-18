@@ -68,8 +68,8 @@
       "typ": "cena",
       "id": "rec582uumvJCNeY4z",
       "produkt": "Plakat Muted Abstract Shapes",
-      "cena": 341.99,
-      "od": "2026-12-16T02:16+01:00"
+      "cena": 322.99,
+      "od": "2026-12-18T12:18+01:00"
     },
     "rec5SLOX6vqbRRcTr:cena": {
       "typ": "cena",
@@ -117,8 +117,15 @@
       "typ": "cena",
       "id": "rec7Y2vRE94cNBD6t",
       "produkt": "Plakat Longing For France No.2",
-      "cena": 319.99,
-      "od": "2026-12-16T02:16+01:00"
+      "cena": 191.99,
+      "od": "2026-12-18T12:18+01:00"
+    },
+    "rec7tqG7PLDF7E412:malo": {
+      "typ": "malo",
+      "id": "rec7tqG7PLDF7E412",
+      "produkt": "Dywan Retro",
+      "cena": null,
+      "od": "2026-12-18T12:18+01:00"
     },
     "rec7yPHJcyAY14q3h:blad": {
       "typ": "blad",
@@ -134,12 +141,12 @@
       "cena": null,
       "od": "2026-12-10T21:39+01:00"
     },
-    "rec8XxcRXTgzmlBMq:blad": {
-      "typ": "blad",
+    "rec8XxcRXTgzmlBMq:wycofany": {
+      "typ": "zniknal",
       "id": "rec8XxcRXTgzmlBMq",
       "produkt": "Narożnik Aura 3-osobowy",
       "cena": null,
-      "od": "2026-11-21T14:49+01:00"
+      "od": "2026-12-18T12:18+01:00"
     },
     "rec8drHx3PVQLIDo9:wycofany": {
       "typ": "niedostepny",
@@ -330,6 +337,13 @@
       "cena": 1739.0,
       "od": "2026-12-08T17:25+01:00"
     },
+    "recFHPfNHyAeH1gVJ:malo": {
+      "typ": "malo",
+      "id": "recFHPfNHyAeH1gVJ",
+      "produkt": "Stół Oda",
+      "cena": null,
+      "od": "2026-12-18T12:18+01:00"
+    },
     "recFVIB2q9vUclNWC:blad": {
       "typ": "blad",
       "id": "recFVIB2q9vUclNWC",
@@ -460,8 +474,8 @@
       "typ": "cena",
       "id": "recJd619bPLvuFPzo",
       "produkt": "Plakat Gentle Divide",
-      "cena": 108.49,
-      "od": "2026-12-16T02:16+01:00"
+      "cena": 92.99,
+      "od": "2026-12-18T12:18+01:00"
     },
     "recK8iueqDQamRLKY:cena": {
       "typ": "cena",
@@ -701,13 +715,6 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recWIFelhddwqdSb6:blad": {
-      "typ": "blad",
-      "id": "recWIFelhddwqdSb6",
-      "produkt": "Original Modern Regał",
-      "cena": null,
-      "od": "2026-11-21T14:49+01:00"
-    },
     "recWKWv4r8DpHzunl:cena": {
       "typ": "cena",
       "id": "recWKWv4r8DpHzunl",
@@ -729,12 +736,26 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
+    "recY4EARCE6CaYme8:cena": {
+      "typ": "cena",
+      "id": "recY4EARCE6CaYme8",
+      "produkt": "Roleta rzymska Capri",
+      "cena": 225.46,
+      "od": "2026-12-18T12:18+01:00"
+    },
     "recYnBppRzmxxgnwr:cena": {
       "typ": "cena",
       "id": "recYnBppRzmxxgnwr",
       "produkt": "Plakat Muted Organic Flow II",
-      "cena": 146.99,
-      "od": "2026-12-08T17:25+01:00"
+      "cena": 125.99,
+      "od": "2026-12-18T12:18+01:00"
+    },
+    "recZFeoSJvDers9as:malo": {
+      "typ": "malo",
+      "id": "recZFeoSJvDers9as",
+      "produkt": "Stolik VentanaZe szklanym blatem, brązowy",
+      "cena": null,
+      "od": "2026-12-18T12:18+01:00"
     },
     "recZISHsjRKLfRqTJ:blad": {
       "typ": "blad",
@@ -792,12 +813,12 @@
       "cena": null,
       "od": "2026-11-20T15:18+01:00"
     },
-    "recc3yy5i7aRZMG0W:blad": {
-      "typ": "blad",
+    "recc3yy5i7aRZMG0W:cena": {
+      "typ": "cena",
       "id": "recc3yy5i7aRZMG0W",
-      "produkt": "Original Modern Szafka RTV",
-      "cena": null,
-      "od": "2026-11-21T14:49+01:00"
+      "produkt": "Fronda Szafka RTV 160 cm, kaszmirowa, drewniane nogi",
+      "cena": 799.0,
+      "od": "2026-12-18T12:18+01:00"
     },
     "recc8468M5no29LNm:cena": {
       "typ": "cena",
@@ -854,13 +875,6 @@
       "produkt": "Biurko Pensacola",
       "cena": null,
       "od": "2026-12-16T17:07+01:00"
-    },
-    "recfci3wzfNMSi6d0:blad": {
-      "typ": "blad",
-      "id": "recfci3wzfNMSi6d0",
-      "produkt": "Original Modern Regał",
-      "cena": null,
-      "od": "2026-11-21T14:49+01:00"
     },
     "recfv3Pmio4mj4hbw:cena": {
       "typ": "cena",
@@ -999,8 +1013,8 @@
       "typ": "cena",
       "id": "recn4WFZyatmjRJ7Y",
       "produkt": "Plakat Scribble",
-      "cena": 111.99,
-      "od": "2026-12-02T00:41+01:00"
+      "cena": 95.99,
+      "od": "2026-12-18T12:18+01:00"
     },
     "recnKRW3LUzr91mni:blad": {
       "typ": "blad",
@@ -1148,13 +1162,6 @@
       "produkt": "Biurko dziecięce Kiddy",
       "cena": null,
       "od": "2026-11-18T23:35+01:00"
-    },
-    "recqkE4I2M8uiwYQh:blad": {
-      "typ": "blad",
-      "id": "recqkE4I2M8uiwYQh",
-      "produkt": "Original Modern Regał",
-      "cena": null,
-      "od": "2026-11-21T14:49+01:00"
     },
     "recqkutVlKiLEad52:blad": {
       "typ": "blad",
@@ -1349,8 +1356,8 @@
       "typ": "cena",
       "id": "recyM6ifiWL7g0cZA",
       "produkt": "Plakat Black and White Coast",
-      "cena": 108.49,
-      "od": "2026-12-08T17:25+01:00"
+      "cena": 92.99,
+      "od": "2026-12-18T12:18+01:00"
     },
     "recyl60KrOUov64Os:cena": {
       "typ": "cena",
@@ -1375,98 +1382,98 @@
     }
   },
   "bledy": {
-    "rec1wLAwEYuAwvTMP": 28,
-    "rec3lKdp4CQAt1zyn": 28,
-    "rec4kkIFqPuiLxMqH": 28,
-    "rec66OTG00r16vw1Q": 28,
-    "rec6i4EuVR4CGiJc5": 28,
-    "rec6r95LhXVBNECgX": 28,
-    "rec7AFSPg92pQORzr": 28,
-    "rec7yPHJcyAY14q3h": 28,
-    "rec8XxcRXTgzmlBMq": 28,
-    "rec9PRLh2zity50OO": 28,
-    "rec9ucVvUJwkji2zB": 28,
-    "rec9vaHAbQz9BRYbr": 28,
-    "recAIaas5zRNaYKUi": 28,
-    "recAnOQlfTJpcfzTu": 28,
-    "recBc1Z0L2ywC7jgp": 28,
-    "recBdCx8YnegelDlc": 28,
-    "recCZuGfQWSsDpQL1": 28,
-    "recCqCZA5zj4kv8ir": 28,
-    "recCwmYOng8wCFnuF": 14,
-    "recDz2IIratknSPaj": 28,
-    "recECOvudpFMfR415": 28,
-    "recEIvXkPK9Cov4Ax": 28,
-    "recETRYIAvD5UwMQX": 5,
-    "recF9pTkZDmehc6Yr": 28,
-    "recFVIB2q9vUclNWC": 28,
-    "recGJtc0zmgwEXZNI": 28,
-    "recGXFdOAG9RELiKe": 28,
-    "recGZOliFqj6Uss07": 28,
-    "recGweSGrPEAf8vFC": 28,
-    "recHA03atJGVePjaE": 28,
-    "recHVqcZHzhfGOaap": 28,
-    "recHvBmpZaSEPol8r": 1,
-    "recIVb2sFvTo3JfPR": 28,
-    "recIcsTemfu1gNMaB": 28,
-    "recInBCiQ0POh6FdW": 28,
-    "recJ1seJQmgG4hY9M": 28,
-    "recJTTWqDd6LnkIe4": 28,
-    "recKUu9donZgVRnqN": 28,
-    "recKVx43EGNVABXy4": 28,
-    "recMa87nWr9jYwKj7": 28,
-    "recN6s2wIdUvLXMSv": 28,
-    "recOEE8q1F5wgi89W": 8,
-    "recPSBPgEUXXrVL8U": 28,
-    "recR5w4hhCCKEUSRd": 28,
-    "recTVJZBKiKtRN0UV": 5,
-    "recUp9fJw7f22aLK5": 28,
-    "recVu9J7tGHQLKmSk": 28,
-    "recW8ZZ185VM8xrBh": 28,
-    "recWIFelhddwqdSb6": 28,
-    "recX5mHkUigSPdtLd": 28,
-    "recX9T3ecSr6ICViI": 28,
-    "recZISHsjRKLfRqTJ": 28,
-    "recZyqKf5I03Nert9": 28,
-    "recaoXlgEbPVhC0bk": 28,
-    "recb5bIbkIYTx7wmS": 3,
-    "recb7MltD4m6eHNHi": 28,
-    "recc3yy5i7aRZMG0W": 28,
-    "reccyb9Awsn1mMHaI": 28,
-    "recdYDywZG1NaG49O": 28,
-    "rece5RPC4FhoNnN3i": 28,
-    "receLiB901S5DgVAw": 28,
-    "recf1GQlWDOskIBI2": 28,
-    "recfci3wzfNMSi6d0": 28,
-    "recgiT3lXfMpoKFV3": 28,
-    "rechB2I8dkhhj3E24": 28,
-    "rechC5kidr5eNaNvZ": 28,
-    "rechiHNo5IvedXIJ3": 28,
-    "recipGKjqR8Xd2gQE": 28,
-    "recjmsQan5UGsSAzr": 28,
-    "reclUFRtLOjnzn0lS": 5,
-    "reclcCY8uH1NBiHAK": 24,
-    "reclni41cXf6eIUK2": 1,
-    "recnKRW3LUzr91mni": 28,
-    "recnLmzWmGIyyaA02": 28,
-    "recpV0ReurRBwEUH0": 5,
-    "recqR1uYEzPoIfesI": 28,
-    "recqkE4I2M8uiwYQh": 28,
-    "recqkutVlKiLEad52": 28,
-    "recsSDWWnCJZRiKsQ": 28,
-    "recsXu5x1ZAKOJxlt": 3,
-    "rectMPPyvcV0mL7U3": 28,
-    "rectMbhXlVjPbw3Z2": 28,
-    "recuKrAHBv1rFgOYk": 5,
-    "recuYBIUgkZkA2nNZ": 28,
-    "recut7857w8dY0xpq": 5,
-    "recvFSCQYVNK8xedu": 28,
-    "recvpRLLuFM5cA04U": 28,
-    "recvue036WTWVM3ow": 28,
-    "recy6nfUFmvk5fpxv": 28,
-    "reczR8eINO0UucFj9": 28
+    "rec0iWYQ73ywCd11b": 1,
+    "rec1wLAwEYuAwvTMP": 29,
+    "rec3lKdp4CQAt1zyn": 29,
+    "rec4kkIFqPuiLxMqH": 29,
+    "rec66OTG00r16vw1Q": 29,
+    "rec6i4EuVR4CGiJc5": 29,
+    "rec6r95LhXVBNECgX": 29,
+    "rec7AFSPg92pQORzr": 29,
+    "rec7yPHJcyAY14q3h": 29,
+    "rec9PRLh2zity50OO": 29,
+    "rec9ucVvUJwkji2zB": 29,
+    "rec9vaHAbQz9BRYbr": 29,
+    "recAIaas5zRNaYKUi": 29,
+    "recAnOQlfTJpcfzTu": 29,
+    "recBc1Z0L2ywC7jgp": 29,
+    "recBdCx8YnegelDlc": 29,
+    "recCZuGfQWSsDpQL1": 29,
+    "recCqCZA5zj4kv8ir": 29,
+    "recCwmYOng8wCFnuF": 15,
+    "recDz2IIratknSPaj": 29,
+    "recECOvudpFMfR415": 29,
+    "recEIvXkPK9Cov4Ax": 29,
+    "recETRYIAvD5UwMQX": 6,
+    "recF9pTkZDmehc6Yr": 29,
+    "recFVIB2q9vUclNWC": 29,
+    "recGJtc0zmgwEXZNI": 29,
+    "recGXFdOAG9RELiKe": 29,
+    "recGZOliFqj6Uss07": 29,
+    "recGweSGrPEAf8vFC": 29,
+    "recHA03atJGVePjaE": 29,
+    "recHVqcZHzhfGOaap": 29,
+    "recIVb2sFvTo3JfPR": 29,
+    "recIcsTemfu1gNMaB": 29,
+    "recInBCiQ0POh6FdW": 29,
+    "recJ1seJQmgG4hY9M": 29,
+    "recJTTWqDd6LnkIe4": 29,
+    "recKUu9donZgVRnqN": 29,
+    "recKVx43EGNVABXy4": 29,
+    "recMa87nWr9jYwKj7": 29,
+    "recN6s2wIdUvLXMSv": 29,
+    "recOEE8q1F5wgi89W": 9,
+    "recPSBPgEUXXrVL8U": 29,
+    "recR5w4hhCCKEUSRd": 29,
+    "recTVJZBKiKtRN0UV": 6,
+    "recUp9fJw7f22aLK5": 29,
+    "recVu9J7tGHQLKmSk": 29,
+    "recW8ZZ185VM8xrBh": 29,
+    "recX5mHkUigSPdtLd": 29,
+    "recX9T3ecSr6ICViI": 29,
+    "recZISHsjRKLfRqTJ": 29,
+    "recZyqKf5I03Nert9": 29,
+    "recaoXlgEbPVhC0bk": 29,
+    "recb5bIbkIYTx7wmS": 4,
+    "recb7MltD4m6eHNHi": 29,
+    "recc7jX6F5bcW52AZ": 1,
+    "reccyb9Awsn1mMHaI": 29,
+    "recdYDywZG1NaG49O": 29,
+    "rece5RPC4FhoNnN3i": 29,
+    "receLiB901S5DgVAw": 29,
+    "recf1GQlWDOskIBI2": 29,
+    "recgiT3lXfMpoKFV3": 29,
+    "rechB2I8dkhhj3E24": 29,
+    "rechC5kidr5eNaNvZ": 29,
+    "rechiHNo5IvedXIJ3": 29,
+    "recih5OWNtGeJC1gC": 1,
+    "recipGKjqR8Xd2gQE": 29,
+    "recjmsQan5UGsSAzr": 29,
+    "reclUFRtLOjnzn0lS": 6,
+    "reclcCY8uH1NBiHAK": 25,
+    "recmhoPydVVnboJuZ": 1,
+    "recnKRW3LUzr91mni": 29,
+    "recnLmzWmGIyyaA02": 29,
+    "reconG8uzUUmTMom5": 1,
+    "recpV0ReurRBwEUH0": 6,
+    "recqR1uYEzPoIfesI": 29,
+    "recqkutVlKiLEad52": 29,
+    "recsSDWWnCJZRiKsQ": 29,
+    "recsXu5x1ZAKOJxlt": 4,
+    "rectMPPyvcV0mL7U3": 29,
+    "rectMbhXlVjPbw3Z2": 29,
+    "rectq7jg9e6GFcYn9": 1,
+    "recuKrAHBv1rFgOYk": 6,
+    "recuYBIUgkZkA2nNZ": 29,
+    "recut7857w8dY0xpq": 6,
+    "recvFSCQYVNK8xedu": 29,
+    "recvpRLLuFM5cA04U": 29,
+    "recvue036WTWVM3ow": 29,
+    "recy6nfUFmvk5fpxv": 29,
+    "reczR8eINO0UucFj9": 29
   },
   "podejrzane": {
+    "rec8XxcRXTgzmlBMq": 1,
     "rec8drHx3PVQLIDo9": 1,
     "rec99o4CoE8iLryR6": 1,
     "recByH29BJ8dpVVRW": 1,
@@ -1486,6 +1493,26 @@
     "recwzfGi97ns3x511": 2
   },
   "zamienniki": {
+    "rec8XxcRXTgzmlBMq": {
+      "propozycje": [
+        {
+          "nazwa": "Jasnoszara rogówka z funkcją spania MORGAN rozkładana na nogach prawa",
+          "sklep": "Black Red White",
+          "url": "https://www.brw.pl/jasnoszara-rogowka-z-funkcja-spania-morgan-rozkladana-na-nogach-prawa,519788",
+          "cena": 2449.0,
+          "cena_ze_strony": true,
+          "wymiary": "250 cm x 145 cm x 90 cm (szer. x gł. x wys.)",
+          "uzasadnienie": "To nowoczesny, jasnoszary narożnik z luźnymi poduchami oparcia, szezlongiem po prawej stronie i funkcją spania (DL), o niemal identycznych wymiarach jak Aura, dzięki czemu wpisze się w ten sam neutralny, minimalistyczny salon.",
+          "zdjecie": "https://static.brw.pl/brw/img/produkt/3512961/jasnoszara-rogowka-z-funkcja-spania-morgan-rozkladana-na-nogach-prawa-medium.jpg",
+          "weryfikacja": "sprawdzony"
+        }
+      ],
+      "uwagi": "Oryginał to miękki, obły narożnik w jasnoszarym/greige weluropodobnym materiale, z szezlongiem po prawej i niewidocznymi nóżkami (ślizgi). Zdjęcie ma białe tło, więc nie widać na nim pokoju. Podaję tylko jedną propozycję, bo tylko tę udało się potwierdzić. Strona BRW MORGAN (wersja prawa) jest otwarta, ma aktywny przycisk „Dodaj do koszyka”, oznaczenie „Dostępny tylko online” i dostawę w ok. 33 dni robocze. Różnice: tapicerka to sztruks, a nie gładka tkanina. Mebel stoi na wysokich metalowych nóżkach (oryginał ich nie ma). Strona nie opisuje kształtu podłokietników. Cena 2 449 zł jest o ok. 55% niższa od ceny oryginału. Architekt powinien obejrzeć zdjęcia na stronie. Sprawdzone, ale odrzucone modele: w BRW Nesna, Bremen, Norefin i Ariado są wyprzedane. BRW Mellow (276x205 cm) i DON (279x203 cm) są za duże i mają inną stylistykę. Westwing Cucita nie ma funkcji spania i jest lewostronna. Nie udało się zweryfikować: Selsey Ombo i Lamarry (szarobeżowy welur, zaokrąglone boki, stylistycznie najbliższe oryginałowi) – serwer cały czas odpowiadał błędem 429. Agata Meble Vigo i Savio oraz oferta Benet na Allegro – błąd 403. Warto sprawdzić ręcznie Selsey Ombo prawostronny i Lamarry, bo wyglądem mogą być bliżej Aury niż MORGAN. W pozostałych sklepach wyszukiwarka nie znalazła pasujących stron produktów.",
+      "odrzucone": [],
+      "blad": false,
+      "data": "2026-12-18T12:18+01:00",
+      "proby": 1
+    },
     "rec8drHx3PVQLIDo9": {
       "propozycje": [],
       "uwagi": "Szukałem zamiennika dla gładkiego panelu ściennego z MDF w stylu Japandi. Oryginał to matowy panel w kolorze Mocha Mousse (kremowy brązowo-beżowy), ok. 30 × 275 cm, z wąskimi pionowymi listwami w tym samym kolorze, kosztował 169 zł. Nie znalazłem żadnego produktu, którego dostępność i parametry mógłbym potwierdzić, dlatego lista jest pusta.\n\n1) Allegro: oryginalny producent (Lamele3D) ma konto na Allegro i prawdopodobnie sprzedaje tam serię Japandi Mocha Mousse lub podobne gładkie panele. Allegro blokuje jednak otwieranie stron (błąd 403 zarówno na stronach ofert, jak i na profilu sprzedawcy). Nie mogłem więc sprawdzić, czy jest tam ta seria, ani potwierdzić żadnej oferty, ceny czy dostępności. Warto ręcznie zajrzeć na allegro.pl/uzytkownik/Lamele3d i wpisać „Japandi mocha”. To najbardziej obiecujący trop.\n\n2) Agata Meble ma kategorię lameli ściennych (np. seria PRIM), ale jej strony też zwróciły błąd 403.\n\n3) BRW: sklep ma tylko klasyczne lamele z ciemnymi szczelinami między listwami, m.in. SunWood Kaszmir na czarnym filcu 275×46 cm (wariant na czarnej płycie jest wyprzedany), panele w dekorach dębu i lamele SPC. Wyglądają wyraźnie inaczej niż jednolity, gładki panel w kolorze mokka, więc ich nie proponuję.\n\n4) IKEA, JYSK, Beliani, Westwing, Sklum, Miamo i Selsey nie mają gładkich dekoracyjnych paneli ściennych w tym stylu. IKEA ma tylko laminowane panele kuchenne SIBBARP, które nie pasują.",
@@ -1823,5 +1850,5 @@
       "proby": 1
     }
   },
-  "ostatni_mail": "2026-12-17"
+  "ostatni_mail": "2026-12-18"
 }
