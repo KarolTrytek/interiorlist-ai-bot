@@ -64,13 +64,6 @@
       "cena": 322.99,
       "od": "2026-12-18T12:18+01:00"
     },
-    "rec5SLOX6vqbRRcTr:cena": {
-      "typ": "cena",
-      "id": "rec5SLOX6vqbRRcTr",
-      "produkt": "Krzesło jadalniane tapicerowane tkaniną i drewnem Cloda",
-      "cena": 319.95,
-      "od": "2026-12-14T23:05+01:00"
-    },
     "rec66OTG00r16vw1Q:blad": {
       "typ": "blad",
       "id": "rec66OTG00r16vw1Q",
@@ -372,6 +365,13 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
+    "recGYsnwH4bKOxJjy:wycofany": {
+      "typ": "niedostepny",
+      "id": "recGYsnwH4bKOxJjy",
+      "produkt": "Loocky Regał niski, zaokrąglony, Orzech Warmia",
+      "cena": null,
+      "od": "2026-12-23T13:19+01:00"
+    },
     "recGZOliFqj6Uss07:blad": {
       "typ": "blad",
       "id": "recGZOliFqj6Uss07",
@@ -484,13 +484,6 @@
       "cena": 92.99,
       "od": "2026-12-18T12:18+01:00"
     },
-    "recK8iueqDQamRLKY:cena": {
-      "typ": "cena",
-      "id": "recK8iueqDQamRLKY",
-      "produkt": "Stolik pomocniczy ogrodowy okrągły Ø40 cm ze stali Yannik",
-      "cena": 254.95,
-      "od": "2026-11-23T17:00+01:00"
-    },
     "recKCxgatELFORlvP:cena": {
       "typ": "cena",
       "id": "recKCxgatELFORlvP",
@@ -525,13 +518,6 @@
       "produkt": "Original Modern Szafka RTV",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
-    },
-    "recNiFSFmTVcExW87:cena": {
-      "typ": "cena",
-      "id": "recNiFSFmTVcExW87",
-      "produkt": "Stolik pomocniczy ogrodowy okrągły Ø40 cm ze stali Yannik",
-      "cena": 254.95,
-      "od": "2026-11-23T17:00+01:00"
     },
     "recO0NTyFTaWdKUnL:cena": {
       "typ": "cena",
@@ -652,13 +638,6 @@
       "cena": null,
       "od": "2026-12-20T11:50+01:00"
     },
-    "recSROhKkVxZU01j7:cena": {
-      "typ": "cena",
-      "id": "recSROhKkVxZU01j7",
-      "produkt": "Stolik pomocniczy ogrodowy okrągły Ø40 cm ze stali Yannik",
-      "cena": 254.95,
-      "od": "2026-11-23T17:00+01:00"
-    },
     "recSReCi7byKUqjMZ:cena": {
       "typ": "cena",
       "id": "recSReCi7byKUqjMZ",
@@ -729,13 +708,6 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recWKWv4r8DpHzunl:cena": {
-      "typ": "cena",
-      "id": "recWKWv4r8DpHzunl",
-      "produkt": "Yannik Stolik pomocniczy ogrodowy okrągły Ø40 cm ze stali Yannik",
-      "cena": 254.95,
-      "od": "2026-11-23T17:00+01:00"
-    },
     "recWkjoKUmRO9SHfA:malo": {
       "typ": "malo",
       "id": "recWkjoKUmRO9SHfA",
@@ -756,13 +728,6 @@
       "produkt": "Matisse - Profil the Femme Plakat",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
-    },
-    "recY4EARCE6CaYme8:cena": {
-      "typ": "cena",
-      "id": "recY4EARCE6CaYme8",
-      "produkt": "Roleta rzymska Capri",
-      "cena": 232.44,
-      "od": "2026-12-22T13:32+01:00"
     },
     "recYnBppRzmxxgnwr:cena": {
       "typ": "cena",
@@ -924,6 +889,13 @@
       "produkt": "William Morris - Willow Bough Plakat",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
+    },
+    "rech2Vi3yZT1JdyzY:wycofany": {
+      "typ": "zniknal",
+      "id": "rech2Vi3yZT1JdyzY",
+      "produkt": "Lampka biurkowa BERYL biały",
+      "cena": null,
+      "od": "2026-12-23T13:19+01:00"
     },
     "rechB2I8dkhhj3E24:blad": {
       "typ": "blad",
@@ -1135,13 +1107,6 @@
       "cena": null,
       "od": "2026-11-18T23:35+01:00"
     },
-    "recq74gOKfiQp8PSJ:cena": {
-      "typ": "cena",
-      "id": "recq74gOKfiQp8PSJ",
-      "produkt": "Rattanowe krzesło do jadalni Tento",
-      "cena": 659.95,
-      "od": "2026-12-14T23:05+01:00"
-    },
     "recqD0JMw6Dm2R3xk:cena": {
       "typ": "cena",
       "id": "recqD0JMw6Dm2R3xk",
@@ -1169,13 +1134,6 @@
       "produkt": "Lampa podłogowa Madali",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
-    },
-    "recqakajIoUqdktzW:cena": {
-      "typ": "cena",
-      "id": "recqakajIoUqdktzW",
-      "produkt": "Krzesło CLAES biały z brązową podstawą",
-      "cena": null,
-      "od": "2026-11-18T23:35+01:00"
     },
     "recqalEvubbfdmkkv:cena": {
       "typ": "cena",
@@ -1251,8 +1209,8 @@
       "typ": "cena",
       "id": "rect3Y2AjBjzo8Bnd",
       "produkt": "Rattanowe krzesło do jadalni Tento",
-      "cena": 619.95,
-      "od": "2026-11-23T17:00+01:00"
+      "cena": 729.95,
+      "od": "2026-12-23T13:19+01:00"
     },
     "rectDuLBK597dudfG:cena": {
       "typ": "cena",
@@ -1408,13 +1366,6 @@
       "cena": 58.49,
       "od": "2026-11-18T23:35+01:00"
     },
-    "recz33CcGtTUi2au2:cena": {
-      "typ": "cena",
-      "id": "recz33CcGtTUi2au2",
-      "produkt": "Lustro ścienne z drewna dębowego Aldreu",
-      "cena": 519.95,
-      "od": "2026-11-23T17:00+01:00"
-    },
     "reczR8eINO0UucFj9:blad": {
       "typ": "blad",
       "id": "reczR8eINO0UucFj9",
@@ -1424,90 +1375,91 @@
     }
   },
   "bledy": {
-    "rec1wLAwEYuAwvTMP": 33,
-    "rec3lKdp4CQAt1zyn": 33,
-    "rec4kkIFqPuiLxMqH": 33,
-    "rec66OTG00r16vw1Q": 33,
-    "rec6i4EuVR4CGiJc5": 33,
-    "rec6r95LhXVBNECgX": 33,
-    "rec7AFSPg92pQORzr": 33,
-    "rec7yPHJcyAY14q3h": 33,
-    "rec8XxcRXTgzmlBMq": 4,
-    "rec9PRLh2zity50OO": 33,
-    "rec9ucVvUJwkji2zB": 33,
-    "rec9vaHAbQz9BRYbr": 33,
-    "recAIaas5zRNaYKUi": 33,
-    "recAnOQlfTJpcfzTu": 33,
-    "recBc1Z0L2ywC7jgp": 33,
-    "recBdCx8YnegelDlc": 33,
-    "recCZuGfQWSsDpQL1": 33,
-    "recCqCZA5zj4kv8ir": 33,
-    "recCwmYOng8wCFnuF": 19,
-    "recDz2IIratknSPaj": 33,
-    "recECOvudpFMfR415": 33,
-    "recEIvXkPK9Cov4Ax": 33,
-    "recF9pTkZDmehc6Yr": 33,
-    "recFVIB2q9vUclNWC": 33,
-    "recGJtc0zmgwEXZNI": 33,
-    "recGXFdOAG9RELiKe": 33,
-    "recGZOliFqj6Uss07": 33,
-    "recGweSGrPEAf8vFC": 33,
-    "recHA03atJGVePjaE": 33,
-    "recHVqcZHzhfGOaap": 33,
-    "recIVb2sFvTo3JfPR": 33,
-    "recIcsTemfu1gNMaB": 33,
-    "recInBCiQ0POh6FdW": 33,
-    "recJ1seJQmgG4hY9M": 33,
-    "recJTTWqDd6LnkIe4": 33,
-    "recKUu9donZgVRnqN": 33,
-    "recKVx43EGNVABXy4": 33,
-    "recMa87nWr9jYwKj7": 33,
-    "recN6s2wIdUvLXMSv": 33,
-    "recOEE8q1F5wgi89W": 13,
-    "recPSBPgEUXXrVL8U": 33,
-    "recR5w4hhCCKEUSRd": 33,
-    "recUp9fJw7f22aLK5": 33,
-    "recVu9J7tGHQLKmSk": 33,
-    "recW8ZZ185VM8xrBh": 33,
-    "recX5mHkUigSPdtLd": 33,
-    "recX9T3ecSr6ICViI": 33,
-    "recZISHsjRKLfRqTJ": 33,
-    "recZyqKf5I03Nert9": 33,
-    "recaoXlgEbPVhC0bk": 33,
-    "recb5bIbkIYTx7wmS": 8,
-    "recb7MltD4m6eHNHi": 33,
-    "reccyb9Awsn1mMHaI": 33,
-    "recdYDywZG1NaG49O": 33,
-    "rece5RPC4FhoNnN3i": 33,
-    "receLiB901S5DgVAw": 33,
-    "recf1GQlWDOskIBI2": 33,
-    "recgiT3lXfMpoKFV3": 33,
-    "rechB2I8dkhhj3E24": 33,
-    "rechC5kidr5eNaNvZ": 33,
-    "rechiHNo5IvedXIJ3": 33,
-    "recipGKjqR8Xd2gQE": 33,
-    "recjmsQan5UGsSAzr": 33,
-    "reclcCY8uH1NBiHAK": 29,
-    "recnKRW3LUzr91mni": 33,
-    "recnLmzWmGIyyaA02": 33,
-    "recqR1uYEzPoIfesI": 33,
-    "recqkutVlKiLEad52": 33,
-    "recsSDWWnCJZRiKsQ": 33,
-    "recsXu5x1ZAKOJxlt": 8,
-    "rectMPPyvcV0mL7U3": 33,
-    "rectMbhXlVjPbw3Z2": 33,
-    "recuYBIUgkZkA2nNZ": 33,
-    "recvFSCQYVNK8xedu": 33,
-    "recvpRLLuFM5cA04U": 33,
-    "recvue036WTWVM3ow": 33,
-    "recy6nfUFmvk5fpxv": 33,
-    "reczR8eINO0UucFj9": 33
+    "rec1wLAwEYuAwvTMP": 34,
+    "rec3lKdp4CQAt1zyn": 34,
+    "rec4kkIFqPuiLxMqH": 34,
+    "rec66OTG00r16vw1Q": 34,
+    "rec6i4EuVR4CGiJc5": 34,
+    "rec6r95LhXVBNECgX": 34,
+    "rec7AFSPg92pQORzr": 34,
+    "rec7yPHJcyAY14q3h": 34,
+    "rec8XxcRXTgzmlBMq": 5,
+    "rec9PRLh2zity50OO": 34,
+    "rec9ucVvUJwkji2zB": 34,
+    "rec9vaHAbQz9BRYbr": 34,
+    "recAIaas5zRNaYKUi": 34,
+    "recAnOQlfTJpcfzTu": 34,
+    "recBc1Z0L2ywC7jgp": 34,
+    "recBdCx8YnegelDlc": 34,
+    "recCZuGfQWSsDpQL1": 34,
+    "recCqCZA5zj4kv8ir": 34,
+    "recCwmYOng8wCFnuF": 20,
+    "recDz2IIratknSPaj": 34,
+    "recECOvudpFMfR415": 34,
+    "recEIvXkPK9Cov4Ax": 34,
+    "recF9pTkZDmehc6Yr": 34,
+    "recFVIB2q9vUclNWC": 34,
+    "recGJtc0zmgwEXZNI": 34,
+    "recGXFdOAG9RELiKe": 34,
+    "recGZOliFqj6Uss07": 34,
+    "recGweSGrPEAf8vFC": 34,
+    "recHA03atJGVePjaE": 34,
+    "recHVqcZHzhfGOaap": 34,
+    "recIVb2sFvTo3JfPR": 34,
+    "recIcsTemfu1gNMaB": 34,
+    "recInBCiQ0POh6FdW": 34,
+    "recJ1seJQmgG4hY9M": 34,
+    "recJTTWqDd6LnkIe4": 34,
+    "recKUu9donZgVRnqN": 34,
+    "recKVx43EGNVABXy4": 34,
+    "recMa87nWr9jYwKj7": 34,
+    "recN6s2wIdUvLXMSv": 34,
+    "recOEE8q1F5wgi89W": 14,
+    "recPSBPgEUXXrVL8U": 34,
+    "recR5w4hhCCKEUSRd": 34,
+    "recUp9fJw7f22aLK5": 34,
+    "recVu9J7tGHQLKmSk": 34,
+    "recW8ZZ185VM8xrBh": 34,
+    "recX5mHkUigSPdtLd": 34,
+    "recX9T3ecSr6ICViI": 34,
+    "recZISHsjRKLfRqTJ": 34,
+    "recZyqKf5I03Nert9": 34,
+    "recaoXlgEbPVhC0bk": 34,
+    "recb5bIbkIYTx7wmS": 9,
+    "recb7MltD4m6eHNHi": 34,
+    "reccyb9Awsn1mMHaI": 34,
+    "recdYDywZG1NaG49O": 34,
+    "rece5RPC4FhoNnN3i": 34,
+    "receLiB901S5DgVAw": 34,
+    "recf1GQlWDOskIBI2": 34,
+    "recgiT3lXfMpoKFV3": 34,
+    "rechB2I8dkhhj3E24": 34,
+    "rechC5kidr5eNaNvZ": 34,
+    "rechiHNo5IvedXIJ3": 34,
+    "recipGKjqR8Xd2gQE": 34,
+    "recjmsQan5UGsSAzr": 34,
+    "reclcCY8uH1NBiHAK": 30,
+    "recnKRW3LUzr91mni": 34,
+    "recnLmzWmGIyyaA02": 34,
+    "recqR1uYEzPoIfesI": 34,
+    "recqkutVlKiLEad52": 34,
+    "recsSDWWnCJZRiKsQ": 34,
+    "recsXu5x1ZAKOJxlt": 9,
+    "rectMPPyvcV0mL7U3": 34,
+    "rectMbhXlVjPbw3Z2": 34,
+    "recuYBIUgkZkA2nNZ": 34,
+    "recvFSCQYVNK8xedu": 34,
+    "recvpRLLuFM5cA04U": 34,
+    "recvue036WTWVM3ow": 34,
+    "recy6nfUFmvk5fpxv": 34,
+    "reczR8eINO0UucFj9": 34
   },
   "podejrzane": {
     "rec8XxcRXTgzmlBMq": 1,
     "rec8drHx3PVQLIDo9": 1,
     "rec99o4CoE8iLryR6": 1,
     "recByH29BJ8dpVVRW": 1,
+    "recGYsnwH4bKOxJjy": 1,
     "recOQ5hzsMNB8EaZK": 2,
     "recQkSdcHOewZ3Nvk": 2,
     "recS0j5t7IoKvD6yc": 2,
@@ -1517,6 +1469,7 @@
     "rece9ckEXDsKHv8AX": 2,
     "recf8ZCGKSbiTVc6V": 1,
     "recgcdT2diL8xw3IO": 2,
+    "rech2Vi3yZT1JdyzY": 1,
     "recnRknvb41TxNzO5": 2,
     "recoN0C0bogWbOLBk": 1,
     "recrxY8il3bTrLaNs": 2,
@@ -1579,6 +1532,37 @@
       "odrzucone": [],
       "blad": false,
       "data": "2026-12-07T17:47+01:00",
+      "proby": 1
+    },
+    "recGYsnwH4bKOxJjy": {
+      "propozycje": [
+        {
+          "nazwa": "Drewniany regał Flin (55 cm)",
+          "sklep": "Sklum",
+          "url": "https://www.sklum.com/pl/kup-regaly/192611--estanteria-en-madera-flin.html",
+          "cena": 749.95,
+          "cena_ze_strony": true,
+          "wymiary": "150 x 35 x 55 cm (szer. x gł. x wys.)",
+          "uzasadnienie": "Niski, szeroki i otwarty regał w ciemnym drewnie, z przesuniętymi półkami i półokrągło zakończonymi nogami, które nawiązują do łukowych podpór Loocky, więc powinien zachować ciepły, miękki charakter aranżacji (zdjęcia pokoju nie było).",
+          "zdjecie": "https://cdn.sklum.com/pl/4465683-large_default/-estanteria-en-madera-flin.jpg",
+          "weryfikacja": "sprawdzony"
+        },
+        {
+          "nazwa": "Regał niski z drewna Renee (ciemne drewno/czarny)",
+          "sklep": "Westwing",
+          "url": "https://www.westwing.pl/low-wooden-shelf-renee-dark-en-24wes35022.html",
+          "cena": 1799.0,
+          "cena_ze_strony": true,
+          "wymiary": "150 x 37 x 60 cm (szer. x gł. x wys.)",
+          "uzasadnienie": "Niski, otwarty regał z fornirem orzecha włoskiego w ciemnym odcieniu, najbliższy oryginałowi kolorem i poziomą proporcją, choć ma czarny metalowy stelaż i prostszą formę bez łuków (dopasowania do pokoju nie dało się sprawdzić bez zdjęcia).",
+          "zdjecie": "",
+          "weryfikacja": "sprawdzony"
+        }
+      ],
+      "uwagi": "Obie propozycje to kompromis: kosztują ok. 3 razy więcej niż oryginał (599 zł) i są niższe (55 i 60 cm zamiast 75 cm, czyli poza ±15%). Szerokość mieści się w tolerancji. Nie znalazłem wiernego odpowiednika w cenie ok. 420–780 zł.\n\nDo sprawdzenia przed podmianą:\n- Flin: strona ma aktywny przycisk „Dodaj do koszyka”, ale podaje dostawę dopiero 2–3.02.2027 i zawiera też tekst „Powiadom mnie, gdy będzie w magazynie”. Warto potwierdzić stan w sklepie. Kolor to ciemne drewno, nie orzech.\n- Renee: można dodać do koszyka, wysyłka 7–10 dni roboczych. Koszt wysyłki nie jest wliczony w cenę.\n\nNie było zdjęcia pokoju, tylko zdjęcie produktu, więc dopasowanie do wnętrza oceni architekt.\n\nLoocky w lectus24.pl: Orzech Warmia, Natural Noble Elm i kaszmirowy mają ten sam wymiar 160 x 34 x 74 cm, ale wszystkie są teraz wyprzedane. Sklep opisuje je jako „tymczasowo niedostępne” i oferuje powiadomienie o powrocie, więc jeśli termin pozwala, warto je włączyć.\n\nTańsza opcja, której nie wpisałem do propozycji: IKEA KALLAX brązowy orzech, 299 zł, po ustawieniu poziomo ok. 147 x 39 x 77 cm (https://www.ikea.com/pl/pl/p/kallax-regal-brazowy-orzech-90653326/). Pasuje kolorem i wymiarami, ale to prosta kratka bez zaokrągleń, a strona nie pokazała dostępności.\n\nZakres szukania: Allegro zablokowało otwieranie ofert, a stron eyeon.design nie mogłem otworzyć, więc te dwa sklepy nie są w pełni sprawdzone. W pozostałych sklepach z listy opierałem się głównie na wynikach wyszukiwarki, nie na przejrzeniu całej oferty.",
+      "odrzucone": [],
+      "blad": false,
+      "data": "2026-12-23T13:17+01:00",
       "proby": 1
     },
     "recOQ5hzsMNB8EaZK": {
@@ -1760,6 +1744,26 @@
       "data": "2026-11-22T14:27+01:00",
       "proby": 1
     },
+    "rech2Vi3yZT1JdyzY": {
+      "propozycje": [
+        {
+          "nazwa": "Lampa stołowa House metalowa biała",
+          "sklep": "Black Red White",
+          "url": "https://www.brw.pl/lampa-stolowa-house-metalowa-biala,44030",
+          "cena": 339.0,
+          "cena_ze_strony": true,
+          "wymiary": "40 x 18 x 62 cm (dł. x szer. x wys.)",
+          "uzasadnienie": "Biała metalowa lampa na okrągłej podstawie, z kloszem na ramieniu, gwintem E27 i tą samą wysokością 62 cm co BERYL, a jej złote detale nawiązują do złotych nóżek stolika na zdjęciu produktu (zdjęcia pokoju nie było).",
+          "zdjecie": "https://static.brw.pl/brw/img/produkt/140850/lampa-stolowa-house-metalowa-biala-mediuma.jpg",
+          "weryfikacja": "sprawdzony"
+        }
+      ],
+      "uwagi": "Jedna propozycja: House z BRW. Różnice wobec oryginału: cena 339 zł jest o ok. 30% wyższa od 260 zł, głębokość to 40 cm (BERYL w wersji czarnej: 32 cm), klosz ma kształt odwróconego kielicha, a lampa ma złote elementy. Strona nie podaje, czy klosz jest regulowany. Dostępność: strona nie oznacza lampy jako wyprzedanej, podaje „Dostępny w sklepach” i dostawę kurierską w 10 dni roboczych, ale nie udało się potwierdzić, że przycisk koszyka jest aktywny. Kształt i kolor znam tylko z opisu strony, bo zdjęć lampy nie widziałem, więc warto je obejrzeć przed podmianą. W katalogu było tylko zdjęcie produktu, bez zdjęcia pokoju, więc dopasowania do wnętrza nie oceniałem.\n\nDo ręcznego sprawdzenia, bo nie mogłem potwierdzić:\n- Ten sam model BERYL biały pojawia się w wynikach Allegro (Aldex/Artera 976B, 62 cm, ceny ok. 217–364 zł). Allegro zablokowało odczyt (błąd 403), więc nie mam linku do konkretnej oferty. To byłby najwierniejszy zamiennik.\n- W sklepie eyeon.design wyniki pokazują czarną wersję BERYL (62 cm, 260 zł). Nie miałem uprawnień do otwarcia tej strony.\n- IKEA NYMÅNE biała z ładowarką: 299 zł, 67 cm, podstawa 21 cm, regulowane ramię. Dostępność się nie wczytała, a klosz jest wąskim walcem (7 cm).\n\nOdrzucone:\n- Westwing Cal (299 zł, w sprzedaży): 50 cm wysokości, czyli poza ±15%, a kolor „czarny, biały” jest niejednoznaczny.\n- BRW Zebrano i BRW lampka metalowa biała 61013: wyprzedane.\n- BRW Lena (49 zł): biało-czarna, z ramieniem regulowanym w 3 punktach i uchwytem do blatu, inny styl.\n- Beliani HELMAND i ALDAN: linki prowadzą do kategorii, a nie do produktu.\n- Selsey Pacquita: strona nie istnieje (404).\n- Agata, lampa z regulowanym kloszem: strona zablokowana (403), a według wyników wyszukiwania ma tylko ok. 40 cm.\n\nW wynikach z Sklum, Lectus24, Miamo i JYSK nie trafiłem na odpowiednik. Sklepów Comfort, Meble MWM i Meble Bogart nie przeszukiwałem.",
+      "odrzucone": [],
+      "blad": false,
+      "data": "2026-12-23T13:19+01:00",
+      "proby": 1
+    },
     "recnRknvb41TxNzO5": {
       "propozycje": [
         {
@@ -1913,5 +1917,5 @@
       "proby": 1
     }
   },
-  "ostatni_mail": "2026-12-22"
+  "ostatni_mail": "2026-12-23"
 }
