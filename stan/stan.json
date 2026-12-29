@@ -190,6 +190,13 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
+    "rec9PcAClauB1Wkxp:cena": {
+      "typ": "cena",
+      "id": "rec9PcAClauB1Wkxp",
+      "produkt": "Cloud Engraving, Beige",
+      "cena": 201.45,
+      "od": "2026-12-29T14:32+01:00"
+    },
     "rec9ucVvUJwkji2zB:blad": {
       "typ": "blad",
       "id": "rec9ucVvUJwkji2zB",
@@ -246,12 +253,12 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recByH29BJ8dpVVRW:wycofany": {
-      "typ": "niedostepny",
-      "id": "recByH29BJ8dpVVRW",
-      "produkt": "Lampa stołowa Shiva",
-      "cena": null,
-      "od": "2026-12-07T17:49+01:00"
+    "recCTNHNlANZPIYeX:cena": {
+      "typ": "cena",
+      "id": "recCTNHNlANZPIYeX",
+      "produkt": "Oriento Stół do jadalni 200 cm, owalny, fornir orzech",
+      "cena": 1849.0,
+      "od": "2026-12-29T14:32+01:00"
     },
     "recCZuGfQWSsDpQL1:blad": {
       "typ": "blad",
@@ -617,13 +624,6 @@
       "cena": 559.0,
       "od": "2026-12-16T02:16+01:00"
     },
-    "recQ8YJRqH44PUpDd:blad": {
-      "typ": "blad",
-      "id": "recQ8YJRqH44PUpDd",
-      "produkt": "Zasłona zaciemniająca LEKA 1x140x300 ciepłoszary",
-      "cena": null,
-      "od": "2026-12-27T12:57+01:00"
-    },
     "recQ8YJRqH44PUpDd:cena": {
       "typ": "cena",
       "id": "recQ8YJRqH44PUpDd",
@@ -775,8 +775,8 @@
       "typ": "cena",
       "id": "recY4EARCE6CaYme8",
       "produkt": "Roleta rzymska Capri",
-      "cena": 230.11,
-      "od": "2026-12-28T15:07+01:00"
+      "cena": 253.29,
+      "od": "2026-12-29T14:32+01:00"
     },
     "recYnBppRzmxxgnwr:cena": {
       "typ": "cena",
@@ -847,13 +847,6 @@
       "produkt": "Sofa Nanea",
       "cena": 5600.65,
       "od": "2026-12-25T13:14+01:00"
-    },
-    "recbEcwNfJrjSJjzo:wycofany": {
-      "typ": "niedostepny",
-      "id": "recbEcwNfJrjSJjzo",
-      "produkt": "Stolik kawowy KENDALL Szkło hartowane Brązowy",
-      "cena": null,
-      "od": "2026-11-20T15:18+01:00"
     },
     "recby5ORUUbtkMlUy:cena": {
       "typ": "cena",
@@ -932,12 +925,19 @@
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
     },
-    "recf8ZCGKSbiTVc6V:wycofany": {
-      "typ": "niedostepny",
+    "recf8ZCGKSbiTVc6V:cena": {
+      "typ": "cena",
+      "id": "recf8ZCGKSbiTVc6V",
+      "produkt": "Biurko Pensacola",
+      "cena": 1022.0,
+      "od": "2026-12-29T14:32+01:00"
+    },
+    "recf8ZCGKSbiTVc6V:malo": {
+      "typ": "malo",
       "id": "recf8ZCGKSbiTVc6V",
       "produkt": "Biurko Pensacola",
       "cena": null,
-      "od": "2026-12-16T17:07+01:00"
+      "od": "2026-12-29T14:32+01:00"
     },
     "recfv3Pmio4mj4hbw:cena": {
       "typ": "cena",
@@ -1170,6 +1170,13 @@
       "cena": null,
       "od": "2026-12-22T13:32+01:00"
     },
+    "recpV0ReurRBwEUH0:blad": {
+      "typ": "blad",
+      "id": "recpV0ReurRBwEUH0",
+      "produkt": "Pax BASIC SEASHELL - drzwi lewe",
+      "cena": null,
+      "od": "2026-12-29T14:32+01:00"
+    },
     "recpV0ReurRBwEUH0:cena": {
       "typ": "cena",
       "id": "recpV0ReurRBwEUH0",
@@ -1331,6 +1338,13 @@
       "cena": 209.3,
       "od": "2026-12-20T11:50+01:00"
     },
+    "recuKrAHBv1rFgOYk:blad": {
+      "typ": "blad",
+      "id": "recuKrAHBv1rFgOYk",
+      "produkt": "Pax BASIC SEASHELL - drzwi prawe",
+      "cena": null,
+      "od": "2026-12-29T14:32+01:00"
+    },
     "recuKrAHBv1rFgOYk:cena": {
       "typ": "cena",
       "id": "recuKrAHBv1rFgOYk",
@@ -1351,6 +1365,13 @@
       "produkt": "Spiral Study Plakat",
       "cena": null,
       "od": "2026-11-21T14:49+01:00"
+    },
+    "recut7857w8dY0xpq:blad": {
+      "typ": "blad",
+      "id": "recut7857w8dY0xpq",
+      "produkt": "Pax BASIC panel boczny 18 mm -  Light Cream",
+      "cena": null,
+      "od": "2026-12-29T14:32+01:00"
     },
     "recvFSCQYVNK8xedu:blad": {
       "typ": "blad",
@@ -1466,109 +1487,133 @@
     }
   },
   "bledy": {
-    "rec1wLAwEYuAwvTMP": 39,
-    "rec3lKdp4CQAt1zyn": 39,
-    "rec4kkIFqPuiLxMqH": 39,
-    "rec66OTG00r16vw1Q": 39,
-    "rec6i4EuVR4CGiJc5": 39,
-    "rec6r95LhXVBNECgX": 39,
-    "rec7AFSPg92pQORzr": 39,
-    "rec7yPHJcyAY14q3h": 39,
-    "rec8XxcRXTgzmlBMq": 10,
-    "rec9PRLh2zity50OO": 39,
-    "rec9ucVvUJwkji2zB": 39,
-    "rec9vaHAbQz9BRYbr": 39,
-    "recAIaas5zRNaYKUi": 39,
-    "recAnOQlfTJpcfzTu": 39,
-    "recBc1Z0L2ywC7jgp": 39,
-    "recBdCx8YnegelDlc": 39,
-    "recCZuGfQWSsDpQL1": 39,
-    "recCqCZA5zj4kv8ir": 39,
-    "recCwmYOng8wCFnuF": 25,
-    "recDz2IIratknSPaj": 39,
-    "recECOvudpFMfR415": 39,
-    "recEIvXkPK9Cov4Ax": 39,
-    "recETRYIAvD5UwMQX": 1,
-    "recF9pTkZDmehc6Yr": 39,
-    "recFVIB2q9vUclNWC": 39,
-    "recGJtc0zmgwEXZNI": 39,
-    "recGXFdOAG9RELiKe": 39,
-    "recGZOliFqj6Uss07": 39,
-    "recGweSGrPEAf8vFC": 39,
-    "recHA03atJGVePjaE": 39,
-    "recHVqcZHzhfGOaap": 39,
-    "recHvBmpZaSEPol8r": 1,
-    "recIVb2sFvTo3JfPR": 39,
-    "recIcsTemfu1gNMaB": 39,
-    "recInBCiQ0POh6FdW": 39,
-    "recJ1seJQmgG4hY9M": 39,
-    "recJTTWqDd6LnkIe4": 39,
-    "recKUu9donZgVRnqN": 39,
-    "recKVx43EGNVABXy4": 39,
-    "recMa87nWr9jYwKj7": 39,
-    "recN6s2wIdUvLXMSv": 39,
-    "recOEE8q1F5wgi89W": 19,
-    "recPSBPgEUXXrVL8U": 39,
-    "recQ8YJRqH44PUpDd": 4,
-    "recR5w4hhCCKEUSRd": 39,
-    "recTVJZBKiKtRN0UV": 1,
-    "recUp9fJw7f22aLK5": 39,
-    "recVu9J7tGHQLKmSk": 39,
-    "recW8ZZ185VM8xrBh": 39,
-    "recX5mHkUigSPdtLd": 39,
-    "recX9T3ecSr6ICViI": 39,
-    "recZISHsjRKLfRqTJ": 39,
-    "recZyqKf5I03Nert9": 39,
-    "recaoXlgEbPVhC0bk": 39,
-    "recb5bIbkIYTx7wmS": 14,
-    "recb7MltD4m6eHNHi": 39,
-    "recc7jX6F5bcW52AZ": 1,
-    "reccyb9Awsn1mMHaI": 39,
-    "recdYDywZG1NaG49O": 39,
-    "rece5RPC4FhoNnN3i": 39,
-    "receLiB901S5DgVAw": 39,
-    "recf1GQlWDOskIBI2": 39,
-    "recgiT3lXfMpoKFV3": 39,
-    "rechB2I8dkhhj3E24": 39,
-    "rechC5kidr5eNaNvZ": 39,
-    "rechiHNo5IvedXIJ3": 39,
-    "recipGKjqR8Xd2gQE": 39,
-    "recjmsQan5UGsSAzr": 39,
-    "reclUFRtLOjnzn0lS": 1,
-    "reclcCY8uH1NBiHAK": 35,
-    "reclni41cXf6eIUK2": 1,
-    "recnKRW3LUzr91mni": 39,
-    "recnLmzWmGIyyaA02": 39,
-    "recpV0ReurRBwEUH0": 2,
-    "recqR1uYEzPoIfesI": 39,
-    "recqkutVlKiLEad52": 39,
-    "recsSDWWnCJZRiKsQ": 39,
-    "recsXu5x1ZAKOJxlt": 14,
-    "rectMPPyvcV0mL7U3": 39,
-    "rectMbhXlVjPbw3Z2": 39,
-    "recuKrAHBv1rFgOYk": 2,
-    "recuYBIUgkZkA2nNZ": 39,
-    "recut7857w8dY0xpq": 2,
-    "recvFSCQYVNK8xedu": 39,
-    "recvpRLLuFM5cA04U": 39,
-    "recvue036WTWVM3ow": 39,
-    "recy6nfUFmvk5fpxv": 39,
-    "reczR8eINO0UucFj9": 39
+    "rec0TApe9Ge0ERHqi": 1,
+    "rec0iWYQ73ywCd11b": 1,
+    "rec0wtjn9ARXIM8VQ": 1,
+    "rec1BiUJxNYbhNhcz": 1,
+    "rec1wLAwEYuAwvTMP": 40,
+    "rec3lKdp4CQAt1zyn": 40,
+    "rec4kkIFqPuiLxMqH": 40,
+    "rec66OTG00r16vw1Q": 40,
+    "rec6i4EuVR4CGiJc5": 40,
+    "rec6r95LhXVBNECgX": 40,
+    "rec7AFSPg92pQORzr": 40,
+    "rec7yPHJcyAY14q3h": 40,
+    "rec8XxcRXTgzmlBMq": 11,
+    "rec8drHx3PVQLIDo9": 1,
+    "rec8fJcioEZWs48WX": 1,
+    "rec9PRLh2zity50OO": 40,
+    "rec9diwJxLfFL06gz": 1,
+    "rec9ucVvUJwkji2zB": 40,
+    "rec9vaHAbQz9BRYbr": 40,
+    "recAIaas5zRNaYKUi": 40,
+    "recAIrAXOZv2DXxLV": 1,
+    "recAnOQlfTJpcfzTu": 40,
+    "recBc1Z0L2ywC7jgp": 40,
+    "recBdCx8YnegelDlc": 40,
+    "recCZuGfQWSsDpQL1": 40,
+    "recCqCZA5zj4kv8ir": 40,
+    "recCwmYOng8wCFnuF": 26,
+    "recDz2IIratknSPaj": 40,
+    "recECOvudpFMfR415": 40,
+    "recEIvXkPK9Cov4Ax": 40,
+    "recETRYIAvD5UwMQX": 2,
+    "recF9pTkZDmehc6Yr": 40,
+    "recFVIB2q9vUclNWC": 40,
+    "recGJtc0zmgwEXZNI": 40,
+    "recGXFdOAG9RELiKe": 40,
+    "recGZOliFqj6Uss07": 40,
+    "recGweSGrPEAf8vFC": 40,
+    "recHA03atJGVePjaE": 40,
+    "recHEzqL5UPdKbxl3": 1,
+    "recHVqcZHzhfGOaap": 40,
+    "recHvBmpZaSEPol8r": 2,
+    "recIVb2sFvTo3JfPR": 40,
+    "recIcsTemfu1gNMaB": 40,
+    "recInBCiQ0POh6FdW": 40,
+    "recIuhH0LA6bJhN9C": 1,
+    "recJ1seJQmgG4hY9M": 40,
+    "recJTTWqDd6LnkIe4": 40,
+    "recKUu9donZgVRnqN": 40,
+    "recKVx43EGNVABXy4": 40,
+    "recMa87nWr9jYwKj7": 40,
+    "recN6s2wIdUvLXMSv": 40,
+    "recOEE8q1F5wgi89W": 20,
+    "recPSBPgEUXXrVL8U": 40,
+    "recQyzxMT87aftSUe": 1,
+    "recR5w4hhCCKEUSRd": 40,
+    "recTINs1Un6hrYH4l": 1,
+    "recTOlHsnJORfD1p5": 1,
+    "recTVJZBKiKtRN0UV": 2,
+    "recUp9fJw7f22aLK5": 40,
+    "recVVbV4cQb3noJcN": 1,
+    "recVbPpCiUoO9OQrz": 1,
+    "recVu9J7tGHQLKmSk": 40,
+    "recW8ZZ185VM8xrBh": 40,
+    "recX5mHkUigSPdtLd": 40,
+    "recX9T3ecSr6ICViI": 40,
+    "recXA7eiwQwdFEl67": 1,
+    "recZISHsjRKLfRqTJ": 40,
+    "recZyqKf5I03Nert9": 40,
+    "recafhDVELEeKFtwP": 1,
+    "recaoXlgEbPVhC0bk": 40,
+    "recb5bIbkIYTx7wmS": 15,
+    "recb7MltD4m6eHNHi": 40,
+    "recc7jX6F5bcW52AZ": 2,
+    "reccyb9Awsn1mMHaI": 40,
+    "recdQBOVVCWWLl5JB": 1,
+    "recdYDywZG1NaG49O": 40,
+    "rece5RPC4FhoNnN3i": 40,
+    "receLiB901S5DgVAw": 40,
+    "recf1GQlWDOskIBI2": 40,
+    "recgiT3lXfMpoKFV3": 40,
+    "rechB2I8dkhhj3E24": 40,
+    "rechC5kidr5eNaNvZ": 40,
+    "rechiHNo5IvedXIJ3": 40,
+    "recih5OWNtGeJC1gC": 1,
+    "recipGKjqR8Xd2gQE": 40,
+    "recjZReIrIIq6vr4Z": 1,
+    "recjmsQan5UGsSAzr": 40,
+    "reclUFRtLOjnzn0lS": 2,
+    "reclcCY8uH1NBiHAK": 36,
+    "reclni41cXf6eIUK2": 2,
+    "recm99ZTHkYDWpfEN": 1,
+    "recmCf5S0t3PtP352": 1,
+    "recmGOwobf1QCnkYo": 1,
+    "recmhoPydVVnboJuZ": 1,
+    "recnKRW3LUzr91mni": 40,
+    "recnLmzWmGIyyaA02": 40,
+    "recncyVutuLQxv8nF": 1,
+    "reconG8uzUUmTMom5": 1,
+    "recpV0ReurRBwEUH0": 3,
+    "recqR1uYEzPoIfesI": 40,
+    "recqkutVlKiLEad52": 40,
+    "recsSDWWnCJZRiKsQ": 40,
+    "recsXu5x1ZAKOJxlt": 15,
+    "rectMPPyvcV0mL7U3": 40,
+    "rectMbhXlVjPbw3Z2": 40,
+    "rectq7jg9e6GFcYn9": 1,
+    "recuKrAHBv1rFgOYk": 3,
+    "recuYBIUgkZkA2nNZ": 40,
+    "recut7857w8dY0xpq": 3,
+    "recvFSCQYVNK8xedu": 40,
+    "recvpRLLuFM5cA04U": 40,
+    "recvue036WTWVM3ow": 40,
+    "recwzzw6n15Fxgkux": 1,
+    "recy6nfUFmvk5fpxv": 40,
+    "reczR8eINO0UucFj9": 40
   },
   "podejrzane": {
     "rec8XxcRXTgzmlBMq": 1,
     "rec8drHx3PVQLIDo9": 1,
     "rec99o4CoE8iLryR6": 1,
-    "recByH29BJ8dpVVRW": 1,
     "recGYsnwH4bKOxJjy": 1,
     "recOQ5hzsMNB8EaZK": 2,
     "recQkSdcHOewZ3Nvk": 2,
     "recS0j5t7IoKvD6yc": 2,
     "recZiAKvD2iaDWno8": 1,
-    "recbEcwNfJrjSJjzo": 2,
     "recc0owCmLjlIEO4d": 2,
     "rece9ckEXDsKHv8AX": 2,
-    "recf8ZCGKSbiTVc6V": 1,
     "recgcdT2diL8xw3IO": 2,
     "rech2Vi3yZT1JdyzY": 1,
     "recnRknvb41TxNzO5": 2,
@@ -1625,14 +1670,6 @@
       "odrzucone": [],
       "blad": false,
       "data": "2026-12-16T02:16+01:00",
-      "proby": 1
-    },
-    "recByH29BJ8dpVVRW": {
-      "propozycje": [],
-      "uwagi": "Nie znalazłem zamiennika, który mogę potwierdzić z pewnością. Oryginał (Kave Home Shiva) to metalowa lampa stołowa: wąska granatowa podstawa w kształcie walca, mosiężny trzonek i płaski, kremowobiały klosz w kształcie stożka, Ø26 × 42 cm. Jest minimalistyczna, w stylu współczesnym, trochę japandi. Mam tylko zdjęcie produktu na białym tle, bez zdjęcia pokoju, więc nie mogłem sprawdzić, czy propozycje pasują do wnętrza.\n\nPrzeszukałem Westwing, Sklum, Beliani, IKEA, Allegro i Miamo. Shivy nie ma w żadnym z dozwolonych sklepów: wyniki prowadziły tylko do kavehome.com i Bonami. Rozważałem i otworzyłem tych kandydatów:\n\n1) **Sklum, „Lampa stołowa z lnu i żelaza Barak”** (https://www.sklum.com/pl/kup-lampy-stolowe/187336-lampa-stolowa-z-lnu-i-zelaza-barak.html). Kształtem jest najbliżej oryginału: stożkowy klosz na walcowej podstawie z żelaza. Strona pokazuje „W magazynie” i cenę 199,95 zł, ale nie wiadomo, czy ta cena dotyczy wersji 30 cm, czy 45 cm. Klosz jest lniany, nie metalowy. Strona nie podaje koloru podstawy ani klosza, a granatowej wersji nic nie potwierdza. Wersja 45 cm ma klosz Ø35 cm, czyli dużo szerszy niż w oryginale. Dlatego jej nie proponuję, choć warto obejrzeć zdjęcia na stronie.\n\n2) **Westwing, „Lampa stołowa Matilda”**, cała z metalu, H45 cm, klosz Ø29 cm, 219–269,90 zł, do koszyka. Wymiary i cena pasują, ale nie ma wersji granatowej. Z opisu nie da się też potwierdzić, że klosz ma kształt stożka: proporcje 29 × 14 cm wskazują raczej na kopułę.\n\n3) Odrzuciłem też:\n- Westwing Anya (granatowa, Ø27 × 42 cm): ma szklany klosz, a na westwing.pl nie znalazłem karty produktu.\n- Sklum Irune: podstawa w kształcie stożka i szeroki klosz.\n- Sklum Elviya: link przekierowuje do kategorii, więc produkt jest prawdopodobnie wycofany.\n- Beliani MOPAN: niebieska lampa z żelaza, ale nie znalazłem strony na beliani.pl i nie mogłem sprawdzić jej kształtu.\n\nNajprościej będzie, jeśli architekt przejrzy w Beliani filtr kształtu klosza „Stożkowy” (11 produktów) razem z kolorem „Niebieski”. Nie dało się odczytać, które konkretne produkty mieszczą się w tym filtrze.",
-      "odrzucone": [],
-      "blad": false,
-      "data": "2026-12-07T17:47+01:00",
       "proby": 1
     },
     "recGYsnwH4bKOxJjy": {
@@ -1746,37 +1783,6 @@
       "data": "2026-11-30T17:41+01:00",
       "proby": 1
     },
-    "recbEcwNfJrjSJjzo": {
-      "propozycje": [
-        {
-          "nazwa": "Stolik kawowy KENDALL Szkło hartowane Czarny",
-          "sklep": "Beliani",
-          "url": "https://www.beliani.pl/szklany-stolik-kawowy-czarny-kendall.html",
-          "cena": 859.0,
-          "cena_ze_strony": true,
-          "wymiary": "100 x 50 x 40 cm",
-          "uzasadnienie": "To ten sam model KENDALL z jednego kawałka giętego szkła hartowanego, ma identyczne wymiary i prawie tę samą cenę, a przyciemniane czarne szkło zostaje w tej samej grupie przydymionych, ciemnych barwionych szkieł, więc pasuje do minimalistycznego salonu tak jak brązowy oryginał.",
-          "zdjecie": "https://pictureserver.net/pic_storage/pic/1d/3e/undef_src_sa_picid_953560_x_376_type_whitesh_image.webp?ver=14",
-          "weryfikacja": "sprawdzony"
-        },
-        {
-          "nazwa": "Stolik kawowy KENDALL Szkło hartowane Przezroczysty",
-          "sklep": "Beliani",
-          "url": "https://www.beliani.pl/szklany-stolik-kawowy-przezroczysty-kendall.html",
-          "cena": 699.0,
-          "cena_ze_strony": true,
-          "wymiary": "100 x 50 x 40 cm",
-          "uzasadnienie": "To ten sam model KENDALL z giętego szkła o identycznej formie i wymiarach, a neutralne przezroczyste szkło pasuje do każdej kolorystyki pokoju i optycznie odciąża wnętrze, przy cenie niższej o około 20%.",
-          "zdjecie": "https://pictureserver.net/pic_storage/pic/3e/e8/undef_src_sa_picid_751281_x_376_type_whitesh_image.webp?ver=42",
-          "weryfikacja": "sprawdzony"
-        }
-      ],
-      "uwagi": "Oryginał to minimalistyczny stolik kawowy w kształcie ławy z jednej tafli giętego, brązowo-bursztynowego szkła hartowanego. Proponuję inne wersje kolorystyczne tego samego modelu KENDALL z Beliani. Mają tę samą formę i te same wymiary, różni je tylko kolor szkła. Strony produktów potwierdzają wymiary 100 x 50 x 40 cm. Strony obu wariantów pokazywały jednocześnie przycisk „Do koszyka” i formularz powiadomienia o dostępności, a pole ceny było na nich puste. Cenę i dostępność odczytałem więc z sekcji wariantów na stronie drugiego koloru: wariant czarny „dostępny od zaraz” za 859 zł, przezroczysty „dostępny od zaraz” za 699 zł. Warto to sprawdzić przed zamówieniem. Brązowy KENDALL jest według Beliani dostępny dopiero od 28.12.2026, więc jeśli termin nie jest pilny, wystarczy poczekać na oryginał. Wariantu niebieskiego (739 zł) nie proponuję, bo kolorem odbiega od brązu. W pozostałych sklepach z listy nie znalazłem stolika z giętego szkła w brązie. Na Westwing jest brązowy szklany stolik Anouk (102 x 63 x 35 cm), ale kosztuje 1799 zł, został ostatni egzemplarz, a strona nie potwierdza konstrukcji z giętego szkła, więc go pominąłem.",
-      "odrzucone": [],
-      "blad": false,
-      "data": "2026-11-21T14:45+01:00",
-      "proby": 1
-    },
     "recc0owCmLjlIEO4d": {
       "propozycje": [
         {
@@ -1815,26 +1821,6 @@
       "odrzucone": [],
       "blad": false,
       "data": "2026-11-22T14:25+01:00",
-      "proby": 1
-    },
-    "recf8ZCGKSbiTVc6V": {
-      "propozycje": [
-        {
-          "nazwa": "Biurko z szufladą Seaford (czarne)",
-          "sklep": "Westwing",
-          "url": "https://www.westwing.pl/desk-seaford-with-drawer-en-21act77402.html",
-          "cena": 739.0,
-          "cena_ze_strony": true,
-          "wymiary": "110 cm x 45 cm x 75 cm (szer. x gł. x wys.)",
-          "uzasadnienie": "Pod względem budowy to niemal ten sam projekt co Pensacola: całe czarne, w stylu skandynawskiego loftu, z szufladą i otwartą wnęką pod blatem na smukłym, malowanym proszkowo metalowym stelażu, więc pasuje do minimalistycznego, nowoczesnego wnętrza w tym samym miejscu.",
-          "zdjecie": "",
-          "weryfikacja": "sprawdzony"
-        }
-      ],
-      "uwagi": "Oryginał to czarne biurko Pensacola marki Unique Furniture. Ma blat w czarnym dębie, szufladę i otwartą wnękę pod blatem oraz cienki czarny metalowy stelaż z krzyżowym wzmocnieniem z tyłu. Na zdjęciu jest białe tło, więc o pokoju wiadomo tylko tyle, że to nowoczesny, minimalistyczny styl z czernią i metalem.\n\nMam jedną propozycję: Westwing Seaford. Wygląd zgadza się prawie idealnie, a na stronie produktu jest przycisk „Do koszyka” i czas dostawy ok. 5 tygodni. Ma jednak trzy minusy:\n- jest płytsze (45 cm zamiast 60) i nieco węższe (110 cm zamiast 120),\n- kosztuje mniej niż przedział ±30% (739 zł),\n- strona podaje różne informacje o blacie: w opisie fornir drewniany, w materiałach MDF oklejany folią.\n\nOdrzuciłem:\n- Beliani JENA: strona nie pokazuje ceny, a nazwa sugeruje połączenie czerni z jasnym drewnem.\n- Lectus24 Carini: wyprzedane.\n- Selsey Vagan: niedostępne i ma drewniane nogi.\n- Selsey Krapina i Bonila: strony zwracają błąd 404.\n- Beliani Casco: link przekierowuje do kategorii.\n- JYSK Stauning i Astrup: dostępne i czarne 120x60, ale bez szuflady i wnęki, więc stylistycznie za proste.\n\nJeśli głębokość 60 cm jest dla architekta ważniejsza niż szuflada, rezerwą jest JYSK Stauning 60x120 za 449 zł (dostępny). Na tej samej stronie Westwing jest też Seaford w wersji beżowo-czarnej za 979 zł, ale jego strony nie sprawdzałem.",
-      "odrzucone": [],
-      "blad": false,
-      "data": "2026-12-16T17:07+01:00",
       "proby": 1
     },
     "recgcdT2diL8xw3IO": {
@@ -2018,5 +2004,5 @@
       "proby": 1
     }
   },
-  "ostatni_mail": "2026-12-28"
+  "ostatni_mail": "2026-12-29"
 }
